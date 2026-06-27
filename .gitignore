@@ -1,8 +1,8 @@
 # created by virtualenv automatically
 # Ignore venv files but track our project files
-Include/
-Lib/
-Scripts/
+/Include/
+/Lib/
+/Scripts/
 pyvenv.cfg
 CACHEDIR.TAG
 
@@ -51,6 +51,13 @@ scripts/scraperAPI/downloaded_pages/
 scripts/models/output_files/
 scripts/models/absa_results/
 scripts/models/absa_smoke_results/
+src/scraperAPI/downloaded_pages/
+src/models/output_files/
+src/models/absa_results/
+src/models/absa_smoke_results/
+
+# Scrapy virtual environment (local dependencies)
+src/Scrapy_Scraper
 
 # Jupyter
 .ipynb_checkpoints/

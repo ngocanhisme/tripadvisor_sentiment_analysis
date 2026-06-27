@@ -1,0 +1,1556 @@
+Review,Aspect,Aspect_Probability,Sentiment,Sentiment_Probability
+Take a Dawn Walk Around the Lake,activities_and_recreation,0.9517,positive,0.9486
+Did not expect the giant turtle,attractions_and_sightseeing,0.9897,negative,0.6853
+A break from the hustle and bustle!,climate_and_atmosphere,0.981,positive,0.9564
+Peaceful Morning,climate_and_atmosphere,0.9766,positive,0.9838
+A lakeside stroll at sunset,attractions_and_sightseeing,0.5977,positive,0.9716
+A lakeside stroll at sunset,climate_and_atmosphere,0.9678,positive,0.9788
+Lovely promenade,climate_and_atmosphere,0.915,positive,0.9924
+amazing !!!,attractions_and_sightseeing,0.7305,positive,0.9954
+SMALL CORNER OF PEACE AND VIBRANCY,attractions_and_sightseeing,0.9766,neutral,0.937
+A tranquil oasis in Hanoi's heart,climate_and_atmosphere,0.9795,positive,0.9917
+A haven of peace in the heart of Hanoi!!!,climate_and_atmosphere,0.979,positive,0.9951
+"Beautiful place, go personally, NO TOUR OPERATORS",attractions_and_sightseeing,0.9214,positive,0.9444
+"Beautiful place, go personally, NO TOUR OPERATORS",visitor_comfort_and_operation,0.6299,negative,0.9864
+The beating heart of Hanoi,climate_and_atmosphere,0.9761,positive,0.9912
+HALONG BAY CRUISE HUNTERS agent on Tripadvisor,service_and_value,0.9839,positive,0.9935
+Walking Street,activities_and_recreation,0.7749,positive,0.6504
+Cheaters in Hoan Kiem,activities_and_recreation,0.8232,positive,0.6474
+Lakes near the old town,attractions_and_sightseeing,0.9834,neutral,0.6315
+Oasis in the old quarter,attractions_and_sightseeing,0.5669,positive,0.9755
+Oasis in the old quarter,climate_and_atmosphere,0.8354,positive,0.9825
+Stunning scenery and historical significance,attractions_and_sightseeing,0.9912,positive,0.9948
+Hoan Kiem Lake,attractions_and_sightseeing,0.9702,neutral,0.5714
+"Hoan Kiem Lake is a must-visit destination in the heart of Hanoi. Surrounded by lush greenery and iconic landmarks like the Turtle Tower and Ngoc Son Temple, it offers a peaceful escape from the city’s hustle. The lake’s walking path is perfect for a relaxing stroll, especially in the early morning when locals practice tai chi. At night, the area comes alive with colorful lights reflecting on the water, creating a magical atmosphere. It’s a beautiful spot to experience Hanoi’s culture, history, and daily life all in one place.",attractions_and_sightseeing,0.8535,positive,0.9933
+"Hoan Kiem Lake is a must-visit destination in the heart of Hanoi. Surrounded by lush greenery and iconic landmarks like the Turtle Tower and Ngoc Son Temple, it offers a peaceful escape from the city’s hustle. The lake’s walking path is perfect for a relaxing stroll, especially in the early morning when locals practice tai chi. At night, the area comes alive with colorful lights reflecting on the water, creating a magical atmosphere. It’s a beautiful spot to experience Hanoi’s culture, history, and daily life all in one place.",climate_and_atmosphere,0.9829,positive,0.9929
+A Moment in the Lake of Love,attractions_and_sightseeing,0.8042,positive,0.9932
+A Moment in the Lake of Love,climate_and_atmosphere,0.6689,positive,0.9936
+"Turtles, Tea, and Two Love Birds",attractions_and_sightseeing,0.9868,positive,0.9833
+"It was OK. The usual people bothering you non-stop to buy stuff. The air quality in Hanoi is so bad, you can't see much. There are two giant petrified turtles in the little pagoda. Some pretty orchids. 15 minutes at most.",logistics_and_infrastructure,0.8086,negative,0.6947
+"It was OK. The usual people bothering you non-stop to buy stuff. The air quality in Hanoi is so bad, you can't see much. There are two giant petrified turtles in the little pagoda. Some pretty orchids. 15 minutes at most.",climate_and_atmosphere,0.5918,negative,0.5487
+"It was OK. The usual people bothering you non-stop to buy stuff. The air quality in Hanoi is so bad, you can't see much. There are two giant petrified turtles in the little pagoda. Some pretty orchids. 15 minutes at most.",visitor_comfort_and_operation,0.8066,negative,0.9163
+"It was OK. The usual people bothering you non-stop to buy stuff. The air quality in Hanoi is so bad, you can't see much. There are two giant petrified turtles in the little pagoda. Some pretty orchids. 15 minutes at most.",cleanliness_and_hygiene,0.9927,negative,0.9593
+Relaxing lake to walk around,activities_and_recreation,0.9722,positive,0.9899
+Serene Escape at Hanoi's Heart,climate_and_atmosphere,0.9697,positive,0.9946
+Normal lake that also smells,attractions_and_sightseeing,0.519,neutral,0.9784
+Normal lake that also smells,cleanliness_and_hygiene,0.9541,neutral,0.9279
+Nice little island,attractions_and_sightseeing,0.9834,positive,0.5882
+Pleasant evening strolls despite tourist crowds,climate_and_atmosphere,0.9336,positive,0.984
+Pleasant evening strolls despite tourist crowds,visitor_comfort_and_operation,0.9409,neutral,0.7506
+A soothing spot amidst the chaos,climate_and_atmosphere,0.9834,positive,0.9902
+Should try,activities_and_recreation,0.6382,positive,0.9147
+The soul of Hanoi!,climate_and_atmosphere,0.9683,positive,0.9954
+Nice walk,activities_and_recreation,0.957,positive,0.8784
+Easy meetup area,logistics_and_infrastructure,0.6611,neutral,0.6106
+Beautiful oasis in the city,attractions_and_sightseeing,0.9707,positive,0.9846
+A moment of healing in the legendary lake,attractions_and_sightseeing,0.9072,positive,0.993
+A moment of healing in the legendary lake,climate_and_atmosphere,0.5815,positive,0.9934
+Visit is mandatory,attractions_and_sightseeing,0.9565,positive,0.9133
+Nice place,attractions_and_sightseeing,0.9736,positive,0.834
+Escape from the chaotic Hanoi,climate_and_atmosphere,0.9697,positive,0.981
+Heart of Hanoi,climate_and_atmosphere,0.9775,positive,0.9905
+Peaceful scene in the heart of the capital,climate_and_atmosphere,0.978,positive,0.9817
+A beneficial space of freedom,climate_and_atmosphere,0.959,positive,0.9871
+Perfect spot for a leisurely stroll,activities_and_recreation,0.9326,positive,0.9574
+Historic lake full of memories,attractions_and_sightseeing,0.9858,positive,0.9904
+Lake of restored sword!,attractions_and_sightseeing,0.9878,positive,0.9945
+Peaceful place in the heart of Hanoi,climate_and_atmosphere,0.98,positive,0.9884
+Nice area,climate_and_atmosphere,0.9771,positive,0.8379
+Hoan Kiem,attractions_and_sightseeing,0.5225,neutral,0.5109
+Beautiful Lake with Important Temple in the Center,attractions_and_sightseeing,0.9937,positive,0.9864
+Great experience,service_and_value,0.9302,positive,0.9962
+A central point in Hanoi,climate_and_atmosphere,0.8584,positive,0.8998
+"Test Everyone, the company is currently running a minigame, everyone participate to receive attractive gifts as well as wish the company a happy birthday.",activities_and_recreation,0.9307,positive,0.9846
+"Test Everyone, the company is currently running a minigame, everyone participate to receive attractive gifts as well as wish the company a happy birthday.",service_and_value,0.7891,positive,0.9892
+Night walking after we shop around the area,activities_and_recreation,0.9844,positive,0.8078
+Enchanting experience,climate_and_atmosphere,0.9673,positive,0.9936
+A tranquil oasis in the heart of Hanoi,climate_and_atmosphere,0.9805,positive,0.9905
+Historic lake,attractions_and_sightseeing,0.9893,positive,0.6483
+There is a lot of activities on weekend and no traffice at all. Close to night market. Good street food and souvenir. Love the atmosphere.,activities_and_recreation,0.5791,positive,0.9935
+There is a lot of activities on weekend and no traffice at all. Close to night market. Good street food and souvenir. Love the atmosphere.,climate_and_atmosphere,0.9609,positive,0.9942
+There is a lot of activities on weekend and no traffice at all. Close to night market. Good street food and souvenir. Love the atmosphere.,dining_and_culinary,0.9775,positive,0.9944
+Hoam Kiem Lake,attractions_and_sightseeing,0.9795,neutral,0.6887
+Nice for a walk or a run but be aware of bad guys,visitor_comfort_and_operation,0.9849,negative,0.8689
+Watch the world go by.,climate_and_atmosphere,0.8892,positive,0.6651
+Landmark,attractions_and_sightseeing,0.9702,positive,0.9543
+Take a Stroll,activities_and_recreation,0.9595,neutral,0.5103
+Well worth a visit,attractions_and_sightseeing,0.9731,positive,0.9924
+Our enchanting lakeside moments,climate_and_atmosphere,0.9639,positive,0.9937
+Another must-visit location in Hanoi.,attractions_and_sightseeing,0.9814,positive,0.9036
+beautiful and ancient,attractions_and_sightseeing,0.9746,positive,0.9902
+6 Wonderful Hours Exploring Hanoi by Night,activities_and_recreation,0.7241,positive,0.994
+6 Wonderful Hours Exploring Hanoi by Night,climate_and_atmosphere,0.749,positive,0.9943
+Beautiful lake in the heart of Hanoi,attractions_and_sightseeing,0.9761,positive,0.9822
+"Two visits, One early",attractions_and_sightseeing,0.5981,neutral,0.7647
+"Two visits, One early",logistics_and_infrastructure,0.8716,neutral,0.939
+A must visit in Hanoi,attractions_and_sightseeing,0.9761,positive,0.9938
+Where romance and bustling vibes meet,climate_and_atmosphere,0.9858,positive,0.9919
+Tranquil oasis in Hanoi's heart,climate_and_atmosphere,0.9795,positive,0.9929
+A must - see lake in HaNoi,attractions_and_sightseeing,0.9878,positive,0.993
+Hoan Kiem Lake is a wonderful place,attractions_and_sightseeing,0.9824,positive,0.9882
+Road Closure on Weekends for a good walkabout,logistics_and_infrastructure,0.9736,neutral,0.9111
+recommend,service_and_value,0.9341,positive,0.9931
+"Located in the center of Hanoi next to the old quarter ,the lake serves as a meeting point for thousands of people. The lake itself is nothing special other than a temple on an island. A place to stroll and watch the world go by",attractions_and_sightseeing,0.9863,neutral,0.9409
+Scenic,attractions_and_sightseeing,0.9868,positive,0.8128
+The heart of Hanoi,climate_and_atmosphere,0.9766,positive,0.9922
+Heart of the city!,climate_and_atmosphere,0.9785,positive,0.9936
+Nice central spot near Old Quarter,climate_and_atmosphere,0.9648,positive,0.9351
+Very pleasant location,logistics_and_infrastructure,0.6938,positive,0.8041
+Very pleasant location,climate_and_atmosphere,0.8853,positive,0.9846
+Tranquility in the heart of Hanoi,climate_and_atmosphere,0.9819,positive,0.9913
+Culture in the Environment,attractions_and_sightseeing,0.936,positive,0.5161
+"pretty lake, free if we just go around",attractions_and_sightseeing,0.9775,neutral,0.9346
+Romantic lakeside walk,climate_and_atmosphere,0.9844,positive,0.9891
+Enchanting oasis in the bustling city,climate_and_atmosphere,0.9785,positive,0.9922
+enchanting lake every evening,climate_and_atmosphere,0.9761,positive,0.9921
+Hoan Kiem Lake is the best place on the weekend!,attractions_and_sightseeing,0.8452,positive,0.9948
+Hoan Kiem Lake is the best place on the weekend!,climate_and_atmosphere,0.6567,positive,0.995
+HALONG HAY CRUISE HUNTERS tripadvisor agent is great,service_and_value,0.9907,positive,0.9949
+Turtle Power at Hoan Kiem Lake!,attractions_and_sightseeing,0.98,positive,0.9813
+At night time the bridge is illuminated and it was a lovely central location to relax from the hustle and bustle of Hanoi's busy life style.,climate_and_atmosphere,0.9868,positive,0.989
+Get up early and enjoy the quiet,climate_and_atmosphere,0.9692,positive,0.9761
+It is the heart of Hanoi,climate_and_atmosphere,0.9771,positive,0.9696
+Beautiful at Night,climate_and_atmosphere,0.9805,positive,0.9866
+Great Place to spend some time - day or night!,climate_and_atmosphere,0.9409,positive,0.9879
+Family friendly lake,attractions_and_sightseeing,0.7109,positive,0.9845
+Family friendly lake,activities_and_recreation,0.6367,positive,0.9775
+Perfect for evening stroll,activities_and_recreation,0.8672,positive,0.9829
+Perfect for evening stroll,climate_and_atmosphere,0.7393,positive,0.9853
+Central Hanoi,climate_and_atmosphere,0.9644,positive,0.6514
+Peaceful and living at the same time,climate_and_atmosphere,0.9834,positive,0.9871
+History of Hanoi,attractions_and_sightseeing,0.9824,positive,0.8994
+Beautiful stay,attractions_and_sightseeing,0.8809,positive,0.9901
+Beautiful lake in middle of Hanoi,attractions_and_sightseeing,0.9824,positive,0.9802
+Relaxing walk in the centre of Hanoi.,activities_and_recreation,0.9575,positive,0.9902
+A little bit of history,attractions_and_sightseeing,0.9868,neutral,0.9226
+Didn't really know what to see,attractions_and_sightseeing,0.9585,negative,0.5918
+Was foggy when I visited..,climate_and_atmosphere,0.9644,neutral,0.6489
+Classic Hanoi must do,attractions_and_sightseeing,0.6611,positive,0.9914
+Must see place,attractions_and_sightseeing,0.9819,positive,0.9918
+A nice lake,attractions_and_sightseeing,0.9868,positive,0.9264
+Recommended early morning (5-7)  - all around sport !!,activities_and_recreation,0.9746,positive,0.9813
+Middle of the city to find peace but dirty water,cleanliness_and_hygiene,0.9927,negative,0.9964
+Gorgeous by day but at night it comes alive,climate_and_atmosphere,0.9849,positive,0.9815
+A Very Nice Amenity,attractions_and_sightseeing,0.9814,positive,0.9922
+You have to walk around the lake at least once,activities_and_recreation,0.9385,neutral,0.5182
+A good place for walking around,activities_and_recreation,0.9751,positive,0.9242
+A very nice short walk,activities_and_recreation,0.895,positive,0.9804
+"A nice brake for view, history and ice 🍦",attractions_and_sightseeing,0.9731,positive,0.9875
+A nice tourist option,activities_and_recreation,0.7598,positive,0.7625
+Landmark,attractions_and_sightseeing,0.9702,positive,0.9543
+nice place to walk around,activities_and_recreation,0.978,positive,0.9108
+"Hoan Kiem Lake is deeply linked to Vietnamese history and folklore. Legend has it that King Le Loi received a magic sword from the god Golden Turtle to help defeat the invading Ming dynasty.  After his victory, while sailing on the lake, a golden turtle appeared and retrieved the sword and returned it to the divine kingdom.  Since then, the lake is called Hoan Kiem, which means ""Returned Sword Lake"".   This legend has consolidated its status as a cultural and spiritual symbol of Vietnam’s independence and resilience.  Highly recommended to take a walk around the place.",attractions_and_sightseeing,0.9883,positive,0.9951
+"A lovely little lake to stroll around and often inadvertantly start people watching as people undertake their daily routines. Also the temple over the ornate red bridge is a lovely thing to do too, very reasonable to go onto. The bridge is lit up at night looking very picturesque.",attractions_and_sightseeing,0.9697,positive,0.9886
+"A lovely little lake to stroll around and often inadvertantly start people watching as people undertake their daily routines. Also the temple over the ornate red bridge is a lovely thing to do too, very reasonable to go onto. The bridge is lit up at night looking very picturesque.",activities_and_recreation,0.5771,positive,0.9898
+"A lovely little lake to stroll around and often inadvertantly start people watching as people undertake their daily routines. Also the temple over the ornate red bridge is a lovely thing to do too, very reasonable to go onto. The bridge is lit up at night looking very picturesque.",climate_and_atmosphere,0.6553,positive,0.9918
+Interesting sword story,attractions_and_sightseeing,0.9849,positive,0.9256
+Gem in the Middle of the Concrete Jungle,attractions_and_sightseeing,0.9805,neutral,0.6594
+Pretty but nothing awesome,attractions_and_sightseeing,0.9736,neutral,0.9829
+Must-see in Hanoi,attractions_and_sightseeing,0.9692,positive,0.9929
+Great Lake and Walk,attractions_and_sightseeing,0.6558,positive,0.9936
+Great Lake and Walk,activities_and_recreation,0.8882,positive,0.9939
+"A ""don't miss"" attraction while in Hanoi",attractions_and_sightseeing,0.981,positive,0.9934
+Pretty setting,attractions_and_sightseeing,0.9243,positive,0.8823
+beautiful temple,attractions_and_sightseeing,0.9902,positive,0.9808
+Sunday morning lake stroll,activities_and_recreation,0.9678,positive,0.9529
+Weekend visit,attractions_and_sightseeing,0.8726,neutral,0.67
+It’s a nice lakw,attractions_and_sightseeing,0.9561,positive,0.8679
+Beautiful especially at night,climate_and_atmosphere,0.9785,positive,0.9865
+When in the area,climate_and_atmosphere,0.8721,neutral,0.8491
+Nice stroll around.,activities_and_recreation,0.9697,positive,0.8228
+Core area of Hannoi Tour!,activities_and_recreation,0.6597,positive,0.9676
+Core area of Hannoi Tour!,climate_and_atmosphere,0.7788,positive,0.9841
+The people and their lake,attractions_and_sightseeing,0.9814,positive,0.7332
+Peaceful and serene,climate_and_atmosphere,0.9756,positive,0.9877
+The place to start visiting Hanoi and see what the locals do on their weekend,activities_and_recreation,0.7134,positive,0.9849
+The place to start visiting Hanoi and see what the locals do on their weekend,climate_and_atmosphere,0.853,positive,0.9898
+Evening out,activities_and_recreation,0.8511,positive,0.8268
+Mesmerizing to say the least !,attractions_and_sightseeing,0.9702,positive,0.994
+Tranquil Lake Inner City,climate_and_atmosphere,0.9775,neutral,0.6858
+Very beautiful!,attractions_and_sightseeing,0.9658,positive,0.9941
+Lovely lake in the middle of the old quarters!,attractions_and_sightseeing,0.9858,positive,0.9884
+Nice time at lake,attractions_and_sightseeing,0.9194,positive,0.9446
+nice lake!,attractions_and_sightseeing,0.9863,positive,0.9517
+Hiking tour,activities_and_recreation,0.9731,neutral,0.6378
+The view was fantastic,attractions_and_sightseeing,0.9888,positive,0.9933
+Nice place for a walk,activities_and_recreation,0.9702,positive,0.5749
+Pleasant Lake View,attractions_and_sightseeing,0.9814,positive,0.9632
+Awesome lake in the middle of city,attractions_and_sightseeing,0.9854,positive,0.9859
+The lake is well worth the visit,attractions_and_sightseeing,0.9824,positive,0.9923
+The most happening place in Hanoi,climate_and_atmosphere,0.9629,positive,0.9912
+Serene walk around the lake,activities_and_recreation,0.6914,positive,0.9475
+Serene walk around the lake,climate_and_atmosphere,0.7554,positive,0.9778
+Green lake,attractions_and_sightseeing,0.9858,neutral,0.8693
+It's on the edge of the old town.,attractions_and_sightseeing,0.8267,neutral,0.861
+1000 years of lake,attractions_and_sightseeing,0.9873,neutral,0.5884
+Lovely lake in the middle of the city (Old Quarter) with a lovely temple connected to shore by a bright red bridge!,attractions_and_sightseeing,0.9937,positive,0.9847
+A romantic gateway,climate_and_atmosphere,0.9731,positive,0.992
+Nice area.,climate_and_atmosphere,0.9785,positive,0.8852
+Charming scenery and convenient for streching the legs,attractions_and_sightseeing,0.9165,positive,0.9888
+Charming scenery and convenient for streching the legs,climate_and_atmosphere,0.8809,positive,0.9905
+City's very centre,climate_and_atmosphere,0.8955,positive,0.8992
+Lovely place,attractions_and_sightseeing,0.96,positive,0.9909
+"Lake,bridge,temple,and the legend",attractions_and_sightseeing,0.9912,positive,0.9735
+Lovely bustling area of the Old Quarter,climate_and_atmosphere,0.9678,positive,0.9862
+Nice spot for a urban run (or just a retreat),activities_and_recreation,0.9331,neutral,0.6228
+Fantastic night and morning view,climate_and_atmosphere,0.98,positive,0.9936
+Peaceful lake in the Old Quarter,attractions_and_sightseeing,0.5879,positive,0.9615
+Peaceful lake in the Old Quarter,climate_and_atmosphere,0.9409,positive,0.9777
+Silence lake in the old quarter of Hanoi,attractions_and_sightseeing,0.8188,positive,0.6283
+Silence lake in the old quarter of Hanoi,climate_and_atmosphere,0.7368,positive,0.7631
+Very happening at night,climate_and_atmosphere,0.9756,positive,0.9823
+Changing faces,climate_and_atmosphere,0.9609,neutral,0.8877
+There are better things to fo,attractions_and_sightseeing,0.5464,negative,0.8865
+There are better things to fo,activities_and_recreation,0.7393,negative,0.9322
+nice lake,attractions_and_sightseeing,0.9854,positive,0.849
+A nice place to walk around,activities_and_recreation,0.9756,positive,0.9332
+Amazing Experience !,service_and_value,0.9326,positive,0.9963
+A nice lake!,attractions_and_sightseeing,0.9868,positive,0.9661
+Central lake,attractions_and_sightseeing,0.9814,neutral,0.8629
+Excalibur similarities,attractions_and_sightseeing,0.9858,neutral,0.8397
+Super Fun,activities_and_recreation,0.9453,positive,0.9941
+Great place to visit,attractions_and_sightseeing,0.9673,positive,0.9904
+Beautiful Oasis in Downtown Hanoi,attractions_and_sightseeing,0.8931,positive,0.9864
+Nice lake with cool views,attractions_and_sightseeing,0.9849,positive,0.9328
+Great for night photos,climate_and_atmosphere,0.8691,positive,0.9692
+"We loved walking around the lake, in both day time and the evening",activities_and_recreation,0.9697,positive,0.9908
+nice walk in the park,activities_and_recreation,0.9668,positive,0.9244
+Lively area,climate_and_atmosphere,0.979,positive,0.9662
+Very romantic,climate_and_atmosphere,0.9761,positive,0.9937
+"Hoan Kiem Lake is a true gem in the center of Hanoi. Despite being surrounded by the busy city, the lake offers a peaceful and refreshing atmosphere. I enjoyed taking a slow walk around the lake in the early morning, watching locals do tai chi, couples taking photos, and street performers entertaining passersby.The red Huc Bridge and Ngoc Son Temple add a touch of charm and history to the whole area. At night, the lights reflect beautifully on the water, making it a magical place to relax. Hoan Kiem Lake is not just a tourist spot—it’s where you really feel the soul of Hanoi.",attractions_and_sightseeing,0.8711,positive,0.9949
+"Hoan Kiem Lake is a true gem in the center of Hanoi. Despite being surrounded by the busy city, the lake offers a peaceful and refreshing atmosphere. I enjoyed taking a slow walk around the lake in the early morning, watching locals do tai chi, couples taking photos, and street performers entertaining passersby.The red Huc Bridge and Ngoc Son Temple add a touch of charm and history to the whole area. At night, the lights reflect beautifully on the water, making it a magical place to relax. Hoan Kiem Lake is not just a tourist spot—it’s where you really feel the soul of Hanoi.",climate_and_atmosphere,0.9854,positive,0.9947
+Hanoi Vietnam,climate_and_atmosphere,0.9067,positive,0.658
+Peaceful Hoan Kiem Lake,attractions_and_sightseeing,0.6162,positive,0.9758
+Peaceful Hoan Kiem Lake,climate_and_atmosphere,0.9126,positive,0.9824
+"Peaceful, clean",climate_and_atmosphere,0.6143,positive,0.9856
+"Peaceful, clean",cleanliness_and_hygiene,0.9902,positive,0.9888
+Peaceful and tranquillity amongst the chaos of the city,climate_and_atmosphere,0.9868,positive,0.9882
+Soul of hanoi,climate_and_atmosphere,0.9512,positive,0.9831
+Enjoyable night walk,activities_and_recreation,0.9561,positive,0.9704
+Lovely place for a leisurely walk,activities_and_recreation,0.9546,positive,0.9834
+Walk around lake,activities_and_recreation,0.9697,neutral,0.5718
+Kids will ask for your help with English,service_and_value,0.8052,positive,0.6725
+Pleasant walk around the lake,activities_and_recreation,0.9282,positive,0.9912
+Enjoyable walk on non vehicle days!,activities_and_recreation,0.9546,positive,0.9464
+Nice lake with a long red bridge and giant turtles.,attractions_and_sightseeing,0.9941,positive,0.8346
+Interesting,attractions_and_sightseeing,0.979,positive,0.6773
+Excellent place for a peaceful walk.,climate_and_atmosphere,0.96,positive,0.991
+Safe and relaxing walk without motorbikes!,logistics_and_infrastructure,0.9634,positive,0.925
+Nice walk,activities_and_recreation,0.957,positive,0.8784
+Most beautiful lake in Hanoi,attractions_and_sightseeing,0.9878,positive,0.9918
+Serene lake,climate_and_atmosphere,0.8921,positive,0.5356
+Great Spot to visit,attractions_and_sightseeing,0.9824,positive,0.9895
+Great setting,attractions_and_sightseeing,0.959,positive,0.9866
+Stroll around,activities_and_recreation,0.9736,neutral,0.6546
+Nice Lake with some beautiful View,attractions_and_sightseeing,0.9922,positive,0.8787
+Night by Hokiem Lake,climate_and_atmosphere,0.9404,positive,0.9495
+Serene landscape and a good place to spend evening.,climate_and_atmosphere,0.981,positive,0.9908
+Worth a walk,activities_and_recreation,0.9312,neutral,0.7835
+Please try to include a walking route around the lake.,activities_and_recreation,0.9292,neutral,0.7861
+Holiday,climate_and_atmosphere,0.5688,positive,0.9035
+Short visit on way To halong bay,attractions_and_sightseeing,0.9102,neutral,0.9479
+Ideal for a bit of refreshment,climate_and_atmosphere,0.9595,positive,0.813
+Iconic Natural Attraction,attractions_and_sightseeing,0.9888,positive,0.9864
+Catch the Sunrise or Sunset if not both when you are there!,attractions_and_sightseeing,0.7251,positive,0.7368
+Catch the Sunrise or Sunset if not both when you are there!,climate_and_atmosphere,0.9141,positive,0.8598
+Great for a peaceful wander and a coffee,climate_and_atmosphere,0.9644,positive,0.9872
+Calm with in the busy Old Quarter,climate_and_atmosphere,0.9834,positive,0.9686
+TL;DR a lake with a temple,attractions_and_sightseeing,0.9912,neutral,0.8318
+Nice views but only a 5mins thing,attractions_and_sightseeing,0.9912,neutral,0.9675
+Beautiful,attractions_and_sightseeing,0.959,positive,0.9853
+Amazing rainfall effect!,attractions_and_sightseeing,0.9438,positive,0.9916
+Nothing special,attractions_and_sightseeing,0.9702,negative,0.887
+City break,attractions_and_sightseeing,0.5684,neutral,0.6732
+Just strolling,activities_and_recreation,0.9521,neutral,0.9689
+Just Chill,climate_and_atmosphere,0.9492,positive,0.7596
+On the lake....,attractions_and_sightseeing,0.8862,neutral,0.8213
+On the lake....,climate_and_atmosphere,0.5566,neutral,0.8538
+Peaceful lake,attractions_and_sightseeing,0.5015,positive,0.9766
+Peaceful lake,climate_and_atmosphere,0.9507,positive,0.9776
+Pretty lake to walk around in good weather.,attractions_and_sightseeing,0.7212,positive,0.7414
+Pretty lake to walk around in good weather.,activities_and_recreation,0.8667,positive,0.7757
+Interesting lake,attractions_and_sightseeing,0.9854,positive,0.7274
+A must visit in Hanoi,attractions_and_sightseeing,0.9761,positive,0.9938
+red bridge,attractions_and_sightseeing,0.9863,neutral,0.8875
+Peaceful,climate_and_atmosphere,0.9741,positive,0.9818
+Great Weekend Gathering Spot,climate_and_atmosphere,0.9238,positive,0.9914
+Perfect for an Evening Walk...,activities_and_recreation,0.6616,positive,0.989
+Perfect for an Evening Walk...,climate_and_atmosphere,0.8857,positive,0.9902
+Polluted Cesspool,cleanliness_and_hygiene,0.9795,negative,0.9965
+Feeling at Hoan Kiem Lake,attractions_and_sightseeing,0.8105,positive,0.9754
+Feeling at Hoan Kiem Lake,climate_and_atmosphere,0.6655,positive,0.9864
+It's Something...,attractions_and_sightseeing,0.79,neutral,0.8646
+worth looking,attractions_and_sightseeing,0.9595,positive,0.8401
+Nice lake,attractions_and_sightseeing,0.9863,positive,0.8326
+Go on weekends,climate_and_atmosphere,0.9463,positive,0.6522
+Come on Weekend,activities_and_recreation,0.7778,positive,0.9457
+peaceful but no so clean lake,cleanliness_and_hygiene,0.9893,negative,0.9921
+Centre of Activity,climate_and_atmosphere,0.6802,positive,0.9391
+Nice but not very special,attractions_and_sightseeing,0.9707,neutral,0.9829
+Walk with a local for best experience,activities_and_recreation,0.9692,positive,0.9928
+Cool place to walk and chill,activities_and_recreation,0.937,positive,0.9884
+Cool place to walk and chill,climate_and_atmosphere,0.6694,positive,0.9888
+Beautiful Lake,attractions_and_sightseeing,0.9893,positive,0.9838
+Hoan Kiem Lake,attractions_and_sightseeing,0.9702,neutral,0.5714
+Ok but just a lake,attractions_and_sightseeing,0.981,neutral,0.9791
+Pretty lake to walk or run around,attractions_and_sightseeing,0.6348,positive,0.5863
+Pretty lake to walk or run around,activities_and_recreation,0.9258,positive,0.6384
+Walk around the lake by day or night,activities_and_recreation,0.9302,neutral,0.7082
+A little trip can be done.,logistics_and_infrastructure,0.8516,neutral,0.9721
+Lots of crowds - turtles and the legend...,attractions_and_sightseeing,0.8364,positive,0.948
+Lots of crowds - turtles and the legend...,visitor_comfort_and_operation,0.9834,negative,0.9588
+Defo worth the visit!,attractions_and_sightseeing,0.9595,positive,0.9958
+A stroll around the Lake,activities_and_recreation,0.9507,positive,0.7525
+Night trip to Hoan Kiem Lake,activities_and_recreation,0.9595,positive,0.7364
+Quite and beautiful place,attractions_and_sightseeing,0.9644,positive,0.9763
+History of Hanoi,attractions_and_sightseeing,0.9824,positive,0.8994
+“Quiet & Wild”,climate_and_atmosphere,0.9775,positive,0.9748
+Beautiful place to have a rest,climate_and_atmosphere,0.9648,positive,0.9887
+Yea good,attractions_and_sightseeing,0.6147,positive,0.9784
+Perfect for a late afternoon stroll,activities_and_recreation,0.9458,positive,0.956
+History on the lake in the Old Quarter.,attractions_and_sightseeing,0.9863,positive,0.8803
+Famous Landmarks & Tourist Attractions in Hanoi,attractions_and_sightseeing,0.9805,positive,0.9346
+A Must walk in Hanoi.,activities_and_recreation,0.9575,positive,0.9954
+Great to relax,climate_and_atmosphere,0.8833,positive,0.9874
+Stroll around the Lake,activities_and_recreation,0.958,positive,0.7006
+Crowded and scenic,attractions_and_sightseeing,0.8066,positive,0.9219
+Crowded and scenic,visitor_comfort_and_operation,0.98,negative,0.9953
+Serenity,climate_and_atmosphere,0.9453,positive,0.9889
+Mr Robert,service_and_value,0.9878,positive,0.9817
+You cant miss it,attractions_and_sightseeing,0.9736,positive,0.992
+Watch the world go by....,climate_and_atmosphere,0.8696,positive,0.5114
+"Great place to walk around and people watch, especially on a Sunday evening.",activities_and_recreation,0.9761,positive,0.9919
+A weekend pleasure,activities_and_recreation,0.8652,positive,0.9883
+Weekend Vehicle-Free Zone makes for Enjoyable Stroll,activities_and_recreation,0.6597,positive,0.9643
+Weekend Vehicle-Free Zone makes for Enjoyable Stroll,logistics_and_infrastructure,0.8848,positive,0.8628
+Landmark of Hanoi,attractions_and_sightseeing,0.8081,positive,0.9703
+Sad to see the water so polluted!,cleanliness_and_hygiene,0.9888,negative,0.9958
+Beautiful lake in center of busy city,attractions_and_sightseeing,0.9863,positive,0.97
+An scenario,attractions_and_sightseeing,0.9326,neutral,0.9142
+"Hoan Kiêm Lake. Hanoi lake in centre of town.
+Walking and or electric cart tour (larger golf cart style)",activities_and_recreation,0.978,positive,0.8538
+A great escape from Hanoi’s mad traffic,logistics_and_infrastructure,0.9458,positive,0.9642
+A great escape from Hanoi’s mad traffic,climate_and_atmosphere,0.7495,positive,0.9903
+Beautiful anytime,climate_and_atmosphere,0.9678,positive,0.9886
+Nice place,attractions_and_sightseeing,0.9736,positive,0.834
+Nice little visit,attractions_and_sightseeing,0.9766,positive,0.7686
+A Must See when in Hanoi,attractions_and_sightseeing,0.9819,positive,0.9944
+Great Public Square,climate_and_atmosphere,0.9565,positive,0.9796
+Nice walk around the lake,activities_and_recreation,0.9644,positive,0.858
+Visit on Weekends!,climate_and_atmosphere,0.9185,positive,0.954
+Beautiful and so much entertainment!,activities_and_recreation,0.9287,positive,0.9949
+Lovely area of the city for a stroll,activities_and_recreation,0.7314,positive,0.9812
+Lovely area of the city for a stroll,climate_and_atmosphere,0.8057,positive,0.9832
+Lake surrounded with activities and food stalls,activities_and_recreation,0.8906,positive,0.9716
+Lake surrounded with activities and food stalls,dining_and_culinary,0.978,positive,0.9879
+Large green lake,attractions_and_sightseeing,0.9888,neutral,0.8981
+PEACEFUL,attractions_and_sightseeing,0.8262,positive,0.9892
+Love to visit on weekends,climate_and_atmosphere,0.9746,positive,0.9786
+Lovely lake!,attractions_and_sightseeing,0.9858,positive,0.9916
+Beautiful,attractions_and_sightseeing,0.959,positive,0.9853
+A lovely walk in the centre of Hanoi,activities_and_recreation,0.9668,positive,0.9878
+Great place by the old quarters for a  walk. Lots of things close by,activities_and_recreation,0.9785,positive,0.967
+Households vacation,attractions_and_sightseeing,0.6875,neutral,0.8155
+Households vacation,activities_and_recreation,0.7329,neutral,0.7251
+Nice but better at night,climate_and_atmosphere,0.9834,neutral,0.799
+Cool and breezy place to stroll and meet the locals,activities_and_recreation,0.6675,positive,0.9874
+Cool and breezy place to stroll and meet the locals,climate_and_atmosphere,0.9463,positive,0.9888
+Walk by the Lake,attractions_and_sightseeing,0.6875,positive,0.7274
+Walk by the Lake,activities_and_recreation,0.813,positive,0.7546
+Beautiful lake,attractions_and_sightseeing,0.9883,positive,0.9826
+Impressive view at night,attractions_and_sightseeing,0.645,positive,0.9899
+Impressive view at night,climate_and_atmosphere,0.9146,positive,0.9862
+Great historical place but pollution is disappointing,cleanliness_and_hygiene,0.9897,negative,0.9963
+A break from the city noise,climate_and_atmosphere,0.9766,positive,0.9456
+The charming heart of Hanoi,climate_and_atmosphere,0.979,positive,0.9913
+The most famous attraction in Hanoi,attractions_and_sightseeing,0.9858,positive,0.9831
+Nice lake,attractions_and_sightseeing,0.9863,positive,0.8326
+"Sighr iver the lake is beautiful, temple a bit touristic but nice",attractions_and_sightseeing,0.9224,positive,0.8334
+"Sighr iver the lake is beautiful, temple a bit touristic but nice",visitor_comfort_and_operation,0.9282,neutral,0.4985
+Walk around,activities_and_recreation,0.9727,neutral,0.7134
+Best place to be during the weekends,climate_and_atmosphere,0.9653,positive,0.9918
+Break from the City Chaos.,climate_and_atmosphere,0.9395,positive,0.921
+Break from the City Chaos.,visitor_comfort_and_operation,0.6265,negative,0.9112
+Main site of Hanoi ...,attractions_and_sightseeing,0.9834,neutral,0.9077
+Cool place in the middle of the city,climate_and_atmosphere,0.8857,positive,0.9724
+Best lake to see in hanoi,attractions_and_sightseeing,0.9849,positive,0.9938
+"Day or night, it's the central feature of Hanoi.",climate_and_atmosphere,0.9805,positive,0.9196
+Walk in the park,activities_and_recreation,0.9731,positive,0.6051
+Beautiful place in Hanoi,climate_and_atmosphere,0.9233,positive,0.9857
+Good place to go,activities_and_recreation,0.75,positive,0.9678
+A Sunday Oasis,attractions_and_sightseeing,0.5005,positive,0.989
+A Sunday Oasis,climate_and_atmosphere,0.8916,positive,0.9898
+Hoan Kiem Lake,attractions_and_sightseeing,0.9702,neutral,0.5714
+"Best ever, for the free walking tour to Hoan Kiem Lake",activities_and_recreation,0.9751,positive,0.9957
+Early Mornong Walk around Kiam Lake,activities_and_recreation,0.9482,positive,0.7853
+Beautiful - definitely go,attractions_and_sightseeing,0.981,positive,0.9936
+Ha Noi,attractions_and_sightseeing,0.5034,positive,0.8662
+Nice walk around the lake,activities_and_recreation,0.9644,positive,0.858
+Lovely and beautiful lake in old the quarter,attractions_and_sightseeing,0.9858,positive,0.989
+Visit at 6am in the morning,logistics_and_infrastructure,0.8389,neutral,0.7523
+"Nice respite, go at sunset",climate_and_atmosphere,0.9805,positive,0.9515
+A great way to spend three to four hours in Hanoi !!,attractions_and_sightseeing,0.7998,positive,0.9932
+"A very pleasant stroll along the sidewalk on the side of the lake.Clean, safe, well illuminated at night.There is a bridge, and a restaurant.Recommend evening rather than day",attractions_and_sightseeing,0.7373,positive,0.9889
+"A very pleasant stroll along the sidewalk on the side of the lake.Clean, safe, well illuminated at night.There is a bridge, and a restaurant.Recommend evening rather than day",climate_and_atmosphere,0.9639,positive,0.9907
+"A very pleasant stroll along the sidewalk on the side of the lake.Clean, safe, well illuminated at night.There is a bridge, and a restaurant.Recommend evening rather than day",cleanliness_and_hygiene,0.9663,positive,0.9903
+Under renovation.,logistics_and_infrastructure,0.98,neutral,0.939
+Is this the soul of Hanoi?,climate_and_atmosphere,0.916,positive,0.908
+Enjoyed temple visit surrounded by smiling families,attractions_and_sightseeing,0.9644,positive,0.9904
+Pleasant respite in the middle of the city,climate_and_atmosphere,0.98,positive,0.9918
+Nothing Special,attractions_and_sightseeing,0.9438,negative,0.7035
+beautiful and peaceful places in Hanoi,climate_and_atmosphere,0.978,positive,0.9888
+Walking,activities_and_recreation,0.9429,positive,0.7499
+Dawn around the lake is a sight to behold,attractions_and_sightseeing,0.938,positive,0.9867
+Dawn around the lake is a sight to behold,climate_and_atmosphere,0.6123,positive,0.9848
+Very nice!,service_and_value,0.7974,positive,0.9955
+Wander around the lake to see interesting people.,attractions_and_sightseeing,0.9653,positive,0.9411
+Lovely Lake in the midst of Hanoi,attractions_and_sightseeing,0.9863,positive,0.9877
+One of my favourite places in Hanoi,climate_and_atmosphere,0.8013,positive,0.994
+Pleasant weekend stroll,activities_and_recreation,0.8467,positive,0.9905
+Pleasant weekend stroll,climate_and_atmosphere,0.6602,positive,0.9918
+Just Beautiful!,attractions_and_sightseeing,0.9673,positive,0.9939
+Rainy weather,climate_and_atmosphere,0.9717,neutral,0.9045
+Beautiful lake in the heart of it all,attractions_and_sightseeing,0.9805,positive,0.9854
+I guess it’s a must ...,attractions_and_sightseeing,0.9619,neutral,0.8342
+Must see in Hanoi,attractions_and_sightseeing,0.979,positive,0.9904
+Serene and extremely beautiful !,climate_and_atmosphere,0.9634,positive,0.9947
+Beautiful area in Hanoi,climate_and_atmosphere,0.9771,positive,0.9818
+Good for a 30 min or 1 hr,attractions_and_sightseeing,0.8394,neutral,0.9817
+Lake in the Old Quarter,attractions_and_sightseeing,0.9775,neutral,0.6975
+A relaxing Lake with an island during the lake,attractions_and_sightseeing,0.9248,positive,0.9836
+A relaxing Lake with an island during the lake,climate_and_atmosphere,0.9092,positive,0.9881
+"Beautiful lake, especially at night",attractions_and_sightseeing,0.7837,positive,0.987
+"Beautiful lake, especially at night",climate_and_atmosphere,0.9072,positive,0.9871
+Gaurav,attractions_and_sightseeing,0.5459,neutral,0.7991
+a great place to hang out for tourists and locals. It could have been perfect if the weather was better. It was really hot so I was perspiring while walking..,climate_and_atmosphere,0.9873,negative,0.9028
+Cultural activity,activities_and_recreation,0.8579,neutral,0.6763
+Lovely in the sunshine.,climate_and_atmosphere,0.9761,positive,0.9928
+An enjoyable walk,activities_and_recreation,0.9688,positive,0.9818
+The lake has many historical significance. Cultural Activities for the Weekend,attractions_and_sightseeing,0.9775,positive,0.9533
+We had a nice time to walk around the lake on later afternoon while our tour tuide took us for walking street food tour,activities_and_recreation,0.9756,positive,0.9843
+Morning walks at the lake,activities_and_recreation,0.9683,positive,0.8379
+Nice lake view at the centre of Hanoi city,attractions_and_sightseeing,0.9756,positive,0.8685
+Lovely Lake and Temple,attractions_and_sightseeing,0.9893,positive,0.992
+"Feels hemmed in, not much green space around it",cleanliness_and_hygiene,0.9551,negative,0.9968
+Happy we chose to stay near the lake,logistics_and_infrastructure,0.9653,positive,0.9143
+Worth a visit....,attractions_and_sightseeing,0.9551,positive,0.8658
+A nice like in the old town,climate_and_atmosphere,0.855,positive,0.9726
+Beautiful Evening Walk,climate_and_atmosphere,0.9819,positive,0.9874
+Beautiful city highlight,attractions_and_sightseeing,0.9683,positive,0.9904
+This was a happy discovery while exploring Hanoi. It was a small little gem nestled in Old Hanoi. The turtle sculptures were really cool.,attractions_and_sightseeing,0.9927,positive,0.9948
+Great view of the lake,attractions_and_sightseeing,0.9902,positive,0.9566
+Getaway from the hustle and bustle,climate_and_atmosphere,0.979,positive,0.9075
+Lake Kiem Hanoi,attractions_and_sightseeing,0.9751,positive,0.6019
+A little underwhelming,attractions_and_sightseeing,0.9473,neutral,0.9668
+Must See Lake in Hanoi,attractions_and_sightseeing,0.9878,positive,0.9891
+Central Point in Hanoi,attractions_and_sightseeing,0.9741,positive,0.7066
+Great place to chill,climate_and_atmosphere,0.9648,positive,0.9907
+A true sense of Hanoi,climate_and_atmosphere,0.9756,positive,0.9943
+Nice place,attractions_and_sightseeing,0.9736,positive,0.834
+nice stroll,activities_and_recreation,0.9604,positive,0.9098
+Hoan Kiem Lake,attractions_and_sightseeing,0.9702,neutral,0.5714
+Go on a weeknd!,climate_and_atmosphere,0.5552,positive,0.9412
+"The pond is in the city center, in the heart of the old city. The red bridge and the small temple on the islet of the lake make it fascinating especially in the evening with the lights.",attractions_and_sightseeing,0.8628,positive,0.9609
+"The pond is in the city center, in the heart of the old city. The red bridge and the small temple on the islet of the lake make it fascinating especially in the evening with the lights.",climate_and_atmosphere,0.9438,positive,0.9722
+Amazing by Day and Night,climate_and_atmosphere,0.9805,positive,0.9912
+Beautiful setting,attractions_and_sightseeing,0.9629,positive,0.9824
+Must to see in Hanoi,attractions_and_sightseeing,0.979,positive,0.9924
+Lovely place for couples,climate_and_atmosphere,0.8218,positive,0.9924
+Beautiful place in the center of City,attractions_and_sightseeing,0.6938,positive,0.9815
+Beautiful place in the center of City,climate_and_atmosphere,0.7402,positive,0.9848
+Go Early in the Day,logistics_and_infrastructure,0.9775,neutral,0.8605
+Lively Shoreline...,climate_and_atmosphere,0.9766,positive,0.9866
+Delightful Day and NIght,activities_and_recreation,0.9009,positive,0.9937
+Is very nice area special in the weekends because is not traffic here. You can walk around and relax.,logistics_and_infrastructure,0.8784,positive,0.9756
+Is very nice area special in the weekends because is not traffic here. You can walk around and relax.,climate_and_atmosphere,0.8931,positive,0.9891
+Beautiful area of Hanoi,climate_and_atmosphere,0.9761,positive,0.9784
+Must see destination in Vietnam,attractions_and_sightseeing,0.9771,positive,0.9908
+Well worth a visit in the early morning,attractions_and_sightseeing,0.8037,positive,0.9861
+Beautiful,attractions_and_sightseeing,0.959,positive,0.9853
+Nice view!,attractions_and_sightseeing,0.9902,positive,0.9309
+Great walk at night,activities_and_recreation,0.8853,positive,0.984
+Great walk at night,climate_and_atmosphere,0.623,positive,0.9764
+We called it turtle temple,attractions_and_sightseeing,0.9854,neutral,0.8032
+Stunning Setting,attractions_and_sightseeing,0.979,positive,0.9924
+Central point of Old Quarter,climate_and_atmosphere,0.9478,positive,0.6363
+Not impressive,attractions_and_sightseeing,0.9614,neutral,0.8471
+Get some nice pictures at night,climate_and_atmosphere,0.959,positive,0.9331
+"Free, fun and a must in the summer.",activities_and_recreation,0.9834,positive,0.9929
+Morning walking  = slice of life,activities_and_recreation,0.9678,positive,0.9919
+Cool change,attractions_and_sightseeing,0.9331,positive,0.9901
+Walk-around the park,activities_and_recreation,0.9722,neutral,0.7224
+Nice walk around the lake,activities_and_recreation,0.9644,positive,0.858
+Hanoi Lake visit,attractions_and_sightseeing,0.9722,positive,0.8128
+Beautiful at night time.,climate_and_atmosphere,0.9785,positive,0.9876
+What a beautiful lake!,attractions_and_sightseeing,0.9888,positive,0.993
+Exciting Area,attractions_and_sightseeing,0.9458,positive,0.6634
+Very nice walk around the lake,activities_and_recreation,0.9644,positive,0.982
+Walking around the lake,activities_and_recreation,0.9702,positive,0.75
+Nice retreat in Hanoi,attractions_and_sightseeing,0.9536,positive,0.9652
+Main vessel n the old quarter,attractions_and_sightseeing,0.8003,neutral,0.8865
+My fav activity any morning,activities_and_recreation,0.9644,positive,0.9843
+Good vantage point and place to promenade.,attractions_and_sightseeing,0.6138,positive,0.9509
+Good vantage point and place to promenade.,climate_and_atmosphere,0.8882,positive,0.9749
+Cute little bubbas,attractions_and_sightseeing,0.5708,positive,0.9792
+Cute little bubbas,climate_and_atmosphere,0.6538,positive,0.977
+A great hub of activity,activities_and_recreation,0.5542,positive,0.9903
+A great hub of activity,climate_and_atmosphere,0.8354,positive,0.9894
+Relaxing and revitalizing,climate_and_atmosphere,0.9287,positive,0.9934
+Visit on a weekend for the weekly closed street party,activities_and_recreation,0.9653,neutral,0.7993
+Relaxing afterwards walk and a few beers,activities_and_recreation,0.9761,positive,0.9811
+Beautiful,attractions_and_sightseeing,0.959,positive,0.9853
+Nice stroll,activities_and_recreation,0.9585,positive,0.8596
+Soak Up the Local Festivities at Hoàn Kiếm Lake on Hanoi Weekends,climate_and_atmosphere,0.7261,positive,0.989
+Nice view in the day and night,attractions_and_sightseeing,0.9185,positive,0.9031
+Nice view in the day and night,climate_and_atmosphere,0.7246,positive,0.9366
+Beautiful lake and delicious cream,attractions_and_sightseeing,0.8955,positive,0.9931
+Beautiful lake and delicious cream,dining_and_culinary,0.9458,positive,0.9946
+Beautiful,attractions_and_sightseeing,0.959,positive,0.9853
+Great place to Relax,climate_and_atmosphere,0.7827,positive,0.9918
+Incredible History!,attractions_and_sightseeing,0.9878,positive,0.9952
+Interesting visit,attractions_and_sightseeing,0.9805,positive,0.8266
+A lovely walk!,activities_and_recreation,0.9702,positive,0.9911
+No traffic on the week ends,logistics_and_infrastructure,0.9712,neutral,0.9136
+Worth more than one visit,attractions_and_sightseeing,0.9731,positive,0.7872
+Holiday attraction,attractions_and_sightseeing,0.9565,positive,0.9591
+Great place,attractions_and_sightseeing,0.8652,positive,0.9918
+Worth a walk around to calm down after the Old Town bustle,climate_and_atmosphere,0.9092,positive,0.885
+"This lake is an excellent site in the Old Quarter. Surrounded by a park where there's always something happening, it makes for a nice contrast to the modern and chaotic streets of Hanoi. The shrine in the middle of the lake is almost mystical in a way...",attractions_and_sightseeing,0.8936,positive,0.9891
+"This lake is an excellent site in the Old Quarter. Surrounded by a park where there's always something happening, it makes for a nice contrast to the modern and chaotic streets of Hanoi. The shrine in the middle of the lake is almost mystical in a way...",climate_and_atmosphere,0.9331,positive,0.9881
+Great for Sundays or Public Holidays to enjoy the local culture.,climate_and_atmosphere,0.916,positive,0.9877
+Nice place to walk,activities_and_recreation,0.9702,positive,0.8738
+A great walk,activities_and_recreation,0.9678,positive,0.9903
+lots of pollution but special ritual taking place,attractions_and_sightseeing,0.8457,positive,0.9883
+lots of pollution but special ritual taking place,cleanliness_and_hygiene,0.9917,negative,0.9685
+Great place for a morning walk and lively evening,activities_and_recreation,0.9302,positive,0.9889
+Great place for a morning walk and lively evening,climate_and_atmosphere,0.7368,positive,0.991
+A great running track,activities_and_recreation,0.9619,positive,0.9812
+Great area for a stroll,activities_and_recreation,0.8711,positive,0.9656
+Great area for a stroll,climate_and_atmosphere,0.7227,positive,0.9735
+Ok not more,attractions_and_sightseeing,0.9521,neutral,0.7903
+Green serene,attractions_and_sightseeing,0.6045,positive,0.9615
+Green serene,climate_and_atmosphere,0.9165,positive,0.966
+The largest lake in Hanoi,attractions_and_sightseeing,0.9844,positive,0.5267
+Central hub in old quarter,climate_and_atmosphere,0.9238,neutral,0.5194
+Stunning sight to behold,attractions_and_sightseeing,0.9834,positive,0.9946
+Great place for an evening walk,activities_and_recreation,0.9355,positive,0.978
+Great place for an evening walk,climate_and_atmosphere,0.5825,positive,0.983
+Beautiful historic lake,attractions_and_sightseeing,0.9893,positive,0.9853
+Pleasant stroll in the heart of the city,activities_and_recreation,0.7129,positive,0.9919
+Pleasant stroll in the heart of the city,climate_and_atmosphere,0.875,positive,0.993
+Quite pretty,attractions_and_sightseeing,0.9556,positive,0.9381
+Awesome View,attractions_and_sightseeing,0.9893,positive,0.9875
+Nice lake,attractions_and_sightseeing,0.9863,positive,0.8326
+A Popular Area For Locals and Tourists,climate_and_atmosphere,0.5942,positive,0.8998
+A Popular Area For Locals and Tourists,visitor_comfort_and_operation,0.6606,neutral,0.9495
+Relaxing stroll,activities_and_recreation,0.9346,positive,0.9822
+Come on Friday/Saturday Evening,logistics_and_infrastructure,0.7856,positive,0.6973
+Beautiful,attractions_and_sightseeing,0.959,positive,0.9853
+Like a market place,activities_and_recreation,0.9805,neutral,0.9359
+Very charming and lively place. A MUST,climate_and_atmosphere,0.9829,positive,0.995
+Tranquil Lake,climate_and_atmosphere,0.9556,neutral,0.512
+Nice garden and beautiful scenery,attractions_and_sightseeing,0.9922,positive,0.9608
+Simple Lake in the centre of the city.,attractions_and_sightseeing,0.9878,positive,0.9073
+It was worth seeing,attractions_and_sightseeing,0.98,positive,0.9916
+Sword?!,attractions_and_sightseeing,0.979,positive,0.5307
+Beautiful lake,attractions_and_sightseeing,0.9883,positive,0.9826
+Nice lake view in the center of Hanoi city,attractions_and_sightseeing,0.9722,positive,0.8741
+Very interesting story and structure,attractions_and_sightseeing,0.9878,positive,0.9876
+Delightful to walk around,activities_and_recreation,0.9731,positive,0.9943
+Good place for a walk,activities_and_recreation,0.9756,positive,0.8957
+Social place,climate_and_atmosphere,0.9731,positive,0.9262
+Poetic lake in the middle of Hanoi's chaotic life,attractions_and_sightseeing,0.5244,positive,0.9203
+Poetic lake in the middle of Hanoi's chaotic life,climate_and_atmosphere,0.9521,positive,0.9325
+Good place to walk around,activities_and_recreation,0.979,positive,0.9636
+Worth a visit,attractions_and_sightseeing,0.9644,positive,0.7952
+Beautiful,attractions_and_sightseeing,0.959,positive,0.9853
+A lovely part of the old quarter,climate_and_atmosphere,0.9727,positive,0.9843
+Lovely in the evening,climate_and_atmosphere,0.98,positive,0.9924
+Good lack,attractions_and_sightseeing,0.8726,neutral,0.5593
+A treat at night,climate_and_atmosphere,0.9785,positive,0.9919
+Nice walking around the lake,activities_and_recreation,0.9702,positive,0.8412
+Beautiful area to walk,activities_and_recreation,0.6646,positive,0.9837
+Beautiful area to walk,climate_and_atmosphere,0.896,positive,0.9852
+Skip entrance fees but just take picture outside,attractions_and_sightseeing,0.7441,neutral,0.8527
+Skip entrance fees but just take picture outside,service_and_value,0.9712,neutral,0.5019
+Hoan Kiem Lake,attractions_and_sightseeing,0.9702,neutral,0.5714
+"Nice ""Escape""",attractions_and_sightseeing,0.9526,positive,0.9386
+Beautiful,attractions_and_sightseeing,0.959,positive,0.9853
+Met nice locals..,service_and_value,0.979,positive,0.9944
+Nice park,activities_and_recreation,0.8125,positive,0.792
+Just 30 minutes will do,attractions_and_sightseeing,0.8184,neutral,0.9628
+The centre of traditional Hanoi,climate_and_atmosphere,0.8706,positive,0.9808
+Weekend festivities at Lake,activities_and_recreation,0.8872,positive,0.8639
+Beautiful and lively,climate_and_atmosphere,0.9771,positive,0.9912
+Quaint but crowded,visitor_comfort_and_operation,0.9844,neutral,0.8053
+So beautiful,attractions_and_sightseeing,0.9106,positive,0.9926
+The heart of Hanoi,climate_and_atmosphere,0.9766,positive,0.9922
+Hoàn Kiếm is the center of Hanoi,climate_and_atmosphere,0.9565,positive,0.6907
+Enjoying Hoan Kiem Lake,attractions_and_sightseeing,0.9707,positive,0.9614
+Sightseeing around the lake,activities_and_recreation,0.9531,positive,0.5225
+Walkway,logistics_and_infrastructure,0.9395,neutral,0.9399
+Stunning lake &atmosphere,attractions_and_sightseeing,0.8184,positive,0.9934
+Stunning lake &atmosphere,climate_and_atmosphere,0.9297,positive,0.9927
+Another pagoda...,attractions_and_sightseeing,0.9893,neutral,0.9555
+nice to walk around,activities_and_recreation,0.9766,positive,0.6772
+The heart of Hanoi,climate_and_atmosphere,0.9766,positive,0.9922
+nice location,logistics_and_infrastructure,0.9805,neutral,0.5173
+Morning Tai Chi,activities_and_recreation,0.9106,positive,0.7093
+evening walk from our hotel,logistics_and_infrastructure,0.9619,neutral,0.5185
+Enjoy during the day but visit again at night,climate_and_atmosphere,0.9634,positive,0.6138
+Enjoy during the day but visit again at night,visitor_comfort_and_operation,0.6108,neutral,0.9284
+Beautiful lake,attractions_and_sightseeing,0.9883,positive,0.9826
+Hoan Kiem Lake,attractions_and_sightseeing,0.9702,neutral,0.5714
+Beautiful,attractions_and_sightseeing,0.959,positive,0.9853
+"Beautiful, but SO busy",visitor_comfort_and_operation,0.9907,negative,0.9876
+Nice walk,activities_and_recreation,0.957,positive,0.8784
+Self toured all around the lake.,activities_and_recreation,0.9585,positive,0.7102
+Nice relaxing walk,activities_and_recreation,0.9033,positive,0.9673
+Nice relaxing walk,climate_and_atmosphere,0.6221,positive,0.976
+Interesting monument,attractions_and_sightseeing,0.9878,positive,0.8358
+Beautiful,attractions_and_sightseeing,0.959,positive,0.9853
+Dancing after dark,activities_and_recreation,0.9614,positive,0.9039
+A delightful natural area in the city centre,attractions_and_sightseeing,0.9287,positive,0.9804
+A delightful natural area in the city centre,climate_and_atmosphere,0.6333,positive,0.9817
+King Explorer,attractions_and_sightseeing,0.96,positive,0.5021
+Just a lake,attractions_and_sightseeing,0.9814,neutral,0.9501
+Hanoi: Tourism,visitor_comfort_and_operation,0.9824,neutral,0.85
+24X7 Lively place,climate_and_atmosphere,0.9629,positive,0.982
+Too many people.,visitor_comfort_and_operation,0.9849,negative,0.9959
+Pleasant Walk In Heart Of Hanoi,climate_and_atmosphere,0.7446,positive,0.9945
+Great walk at twilight,activities_and_recreation,0.793,positive,0.9846
+Great walk at twilight,climate_and_atmosphere,0.7461,positive,0.9778
+Very pretty,attractions_and_sightseeing,0.9692,positive,0.9806
+High scenery,attractions_and_sightseeing,0.9883,positive,0.9605
+Nice setting for a walk,climate_and_atmosphere,0.9385,positive,0.898
+Relaxing walk!,activities_and_recreation,0.9736,positive,0.9893
+Hoan Kiem Lake,attractions_and_sightseeing,0.9702,neutral,0.5714
+peaceful space,climate_and_atmosphere,0.9775,positive,0.9618
+"I visited Hồ Gươm recently and it was such a peaceful and scenic place. The lake itself is stunning, especially in the early morning or at sunset when the light reflects on the water. Walking around the lake is very relaxing, and there are plenty of benches and cafes nearby to sit and enjoy the view.The area is full of life, with street performers, vendors, and locals going about their day, which makes it feel very authentic. I also enjoyed exploring the surrounding streets, which have lots of interesting shops and historic architecture.Overall, Hồ Gươm is a must-visit spot in Hanoi — perfect for a stroll, some photos, or just to soak in the atmosphere.",climate_and_atmosphere,0.9863,positive,0.9948
+Nice lake and night atmosphere,climate_and_atmosphere,0.9751,positive,0.969
+Nice place,attractions_and_sightseeing,0.9736,positive,0.834
+It is what it is,attractions_and_sightseeing,0.9043,neutral,0.962
+"serene, at times bizarre",climate_and_atmosphere,0.9663,positive,0.8331
+"Lovely, particularly in week end nights",climate_and_atmosphere,0.9731,positive,0.9922
+nice lake and bustling with life,attractions_and_sightseeing,0.7812,positive,0.972
+nice lake and bustling with life,climate_and_atmosphere,0.9692,positive,0.9841
+a must see place in Hanoi,attractions_and_sightseeing,0.9829,positive,0.9914
+Beautiful,attractions_and_sightseeing,0.959,positive,0.9853
+Hanoi's beating heart,climate_and_atmosphere,0.9756,positive,0.9862
+Beautiful locale in old Hanoi,climate_and_atmosphere,0.8735,positive,0.9822
+Great for a Stroll,activities_and_recreation,0.9697,positive,0.9575
+Peace amid the chaos!,climate_and_atmosphere,0.9844,positive,0.9888
+if you want to walk around a lake!!!,activities_and_recreation,0.9727,neutral,0.5631
+Lake of Restored Sword,attractions_and_sightseeing,0.9844,positive,0.9766
+Hoan Kim Lake,attractions_and_sightseeing,0.978,neutral,0.6761
+Beautiful,attractions_and_sightseeing,0.959,positive,0.9853
+Lovely for photos,attractions_and_sightseeing,0.9692,positive,0.9926
+Good for night walking,activities_and_recreation,0.9727,neutral,0.6396
+An old but crowded lake,attractions_and_sightseeing,0.8657,neutral,0.9262
+An old but crowded lake,visitor_comfort_and_operation,0.9541,negative,0.7905
+The ideal place for walking and shopping,activities_and_recreation,0.9873,positive,0.9865
+Great Strolls Around the Lake,activities_and_recreation,0.9683,positive,0.9909
+Interesting tale,attractions_and_sightseeing,0.9844,positive,0.9269
+Lovely,attractions_and_sightseeing,0.9136,positive,0.9931
+A nice lake at the heat of the city.,attractions_and_sightseeing,0.8618,positive,0.8786
+A nice lake at the heat of the city.,climate_and_atmosphere,0.9277,positive,0.9268
+Not a must but hard to miss,attractions_and_sightseeing,0.9854,positive,0.8279
+Hanoi one of the  dirtiest city in the world,cleanliness_and_hygiene,0.978,negative,0.9961
+Hoan Kiem Lake,attractions_and_sightseeing,0.9702,neutral,0.5714
+Quick visit & taking stroll around the lake,activities_and_recreation,0.9429,neutral,0.7082
+Morning walk around the lake,activities_and_recreation,0.9653,positive,0.713
+Peaceful,climate_and_atmosphere,0.9741,positive,0.9818
+Lake Hoan Kiem,attractions_and_sightseeing,0.9595,neutral,0.6005
+Scenic,attractions_and_sightseeing,0.9868,positive,0.8128
+Hoen kiem lake,attractions_and_sightseeing,0.9409,neutral,0.7722
+Worthwhile to add to any visit to Hanoi,attractions_and_sightseeing,0.9771,positive,0.9806
+Beautiful Lake,attractions_and_sightseeing,0.9893,positive,0.9838
+Lake of the Restored Sword,attractions_and_sightseeing,0.9873,positive,0.7474
+Hoan Kiem Lake,attractions_and_sightseeing,0.9702,neutral,0.5714
+The symbol of Hanoi,attractions_and_sightseeing,0.6582,positive,0.8674
+The symbol of Hanoi,climate_and_atmosphere,0.6538,positive,0.9276
+Beautiful lake in the centre of a very busy city,attractions_and_sightseeing,0.9873,positive,0.9605
+Exciting View,attractions_and_sightseeing,0.9863,positive,0.9278
+Romantic? Not really,climate_and_atmosphere,0.9805,negative,0.771
+Nice place to be on a sunny day...,climate_and_atmosphere,0.9712,positive,0.9332
+Hoan Kiem Lake and Ngoc Son Temple,attractions_and_sightseeing,0.9873,positive,0.528
+The wonderful tourist destination in the old town gives you a great vacation with a lot of tourists like and crowded in this place.,visitor_comfort_and_operation,0.9897,negative,0.961
+A normal lake,attractions_and_sightseeing,0.9829,neutral,0.9834
+Nice experience,attractions_and_sightseeing,0.7446,positive,0.9215
+Peaceful!!!,climate_and_atmosphere,0.9736,positive,0.9909
+Nice to walk around esp on weekend nights,activities_and_recreation,0.9683,positive,0.7255
+Hoan Kiem Lake,attractions_and_sightseeing,0.9702,neutral,0.5714
+Beautiful lake and temple,attractions_and_sightseeing,0.9912,positive,0.9879
+Lake in the city,attractions_and_sightseeing,0.9814,neutral,0.8779
+Pretty lake with an important historical legend,attractions_and_sightseeing,0.9927,positive,0.9372
+love this lake,attractions_and_sightseeing,0.9678,positive,0.9934
+Nice to walk around,activities_and_recreation,0.9756,neutral,0.5802
+Race or stroll,activities_and_recreation,0.9775,neutral,0.6863
+Peaceful,climate_and_atmosphere,0.9741,positive,0.9818
+Lovely,attractions_and_sightseeing,0.9136,positive,0.9931
+A Peaceful Lake Amid the Busy Old Town of Hanoi,attractions_and_sightseeing,0.7832,positive,0.9765
+A Peaceful Lake Amid the Busy Old Town of Hanoi,climate_and_atmosphere,0.9629,positive,0.9829
+Visit on the weekend,climate_and_atmosphere,0.8447,neutral,0.7165
+Visit on the weekend,climate_and_atmosphere,0.8447,neutral,0.7165
+Nice lake in the middle of the centre,attractions_and_sightseeing,0.9844,positive,0.7975
+Very pretty lake,attractions_and_sightseeing,0.9863,positive,0.9687
+Watching local life,activities_and_recreation,0.6074,positive,0.9081
+Watching local life,climate_and_atmosphere,0.7241,positive,0.8863
+Hoan Kiem Lake,attractions_and_sightseeing,0.9702,neutral,0.5714
+Beautiful!,attractions_and_sightseeing,0.9722,positive,0.9917
+This is a must when in Hanoi,attractions_and_sightseeing,0.8086,positive,0.9936
+Nice for a walk,activities_and_recreation,0.9648,neutral,0.9312
+The lake told a story,attractions_and_sightseeing,0.9814,positive,0.9588
+"We wary of unscrupulous ""taxi"" drivers",service_and_value,0.9346,negative,0.9932
+Peace amongst chaos,climate_and_atmosphere,0.9824,positive,0.9673
+Just another beautiful place. So serene and lovely. A wonderful place to walk and experience peace and contentment.,climate_and_atmosphere,0.9834,positive,0.9938
+just walking,activities_and_recreation,0.9585,neutral,0.9513
+Lake in Centre of Hanoi,attractions_and_sightseeing,0.9824,positive,0.5365
+Lake of the Restored Sword,attractions_and_sightseeing,0.9873,positive,0.7474
+Excellent Lake and park in the heart of Hanoi! A refreshing break from the busy city,attractions_and_sightseeing,0.9658,positive,0.992
+Excellent Lake and park in the heart of Hanoi! A refreshing break from the busy city,climate_and_atmosphere,0.9316,positive,0.9919
+historical hanoi,attractions_and_sightseeing,0.9707,positive,0.8039
+Hoan Kiem Lake,attractions_and_sightseeing,0.9702,neutral,0.5714
+Hoan Kiem lake,attractions_and_sightseeing,0.9683,neutral,0.8133
+"Quite a cute lake within Hanoi, street vendors walking around with knick knacks and food stalls keep it lively.",attractions_and_sightseeing,0.7461,positive,0.9699
+"Quite a cute lake within Hanoi, street vendors walking around with knick knacks and food stalls keep it lively.",activities_and_recreation,0.6509,positive,0.9685
+"Quite a cute lake within Hanoi, street vendors walking around with knick knacks and food stalls keep it lively.",climate_and_atmosphere,0.8877,positive,0.9746
+Nice place to walk around.  It is like an outdoor fitness gym. Coffee / cafe place to have a drink or snack.,activities_and_recreation,0.9912,positive,0.9082
+Busy and interesting any time of the day,climate_and_atmosphere,0.9497,neutral,0.7012
+Busy and interesting any time of the day,visitor_comfort_and_operation,0.5181,neutral,0.9678
+Nice to know,attractions_and_sightseeing,0.9492,neutral,0.8245
+Beautiful,attractions_and_sightseeing,0.959,positive,0.9853
+Nice story,attractions_and_sightseeing,0.9863,positive,0.9584
+Tranquil place in a busy city,climate_and_atmosphere,0.979,positive,0.9468
+Peaceful stroll with the local people,activities_and_recreation,0.7705,positive,0.9866
+Peaceful stroll with the local people,climate_and_atmosphere,0.792,positive,0.9887
+Great at weekends,climate_and_atmosphere,0.9619,positive,0.9802
+Beautifully restored,attractions_and_sightseeing,0.9888,positive,0.9918
+"Nothing special but cheap, so nice to see. There's the old dead turtle in a glass box for everyone to see.",attractions_and_sightseeing,0.9346,positive,0.9199
+"Nothing special but cheap, so nice to see. There's the old dead turtle in a glass box for everyone to see.",service_and_value,0.9448,positive,0.9323
+old temple in middle of lake,attractions_and_sightseeing,0.9897,neutral,0.858
+Beautiful at night Specially,climate_and_atmosphere,0.979,positive,0.9894
+Nice walk,activities_and_recreation,0.957,positive,0.8784
+Took a Morning Walk from the Old Quarter,activities_and_recreation,0.9473,positive,0.6528
+Good vacation venue and free of charge.,logistics_and_infrastructure,0.9536,positive,0.9676
+Green Island right in the city center!,attractions_and_sightseeing,0.9663,positive,0.9183
+Nice place,attractions_and_sightseeing,0.9736,positive,0.834
+Wonderful area to take a stroll.,activities_and_recreation,0.8013,positive,0.9902
+Wonderful area to take a stroll.,climate_and_atmosphere,0.8101,positive,0.9915
+Nice Spot to bisit,attractions_and_sightseeing,0.9771,positive,0.8268
+Crowded and Dull,visitor_comfort_and_operation,0.9878,negative,0.9966
+beautifully maintained.,attractions_and_sightseeing,0.7754,positive,0.9923
+beautifully maintained.,cleanliness_and_hygiene,0.9082,positive,0.9905
+Nice place,attractions_and_sightseeing,0.9736,positive,0.834
+A mysterious...swamp?,attractions_and_sightseeing,0.8442,neutral,0.591
+wonderful cruise trip with HALONG BAY CRUISE HUNTERS,activities_and_recreation,0.8296,positive,0.9956
+wonderful cruise trip with HALONG BAY CRUISE HUNTERS,service_and_value,0.7656,positive,0.9957
+Pleasant experience,attractions_and_sightseeing,0.7861,positive,0.9948
+Beautiful evening spent walking around the lake!,activities_and_recreation,0.9692,positive,0.9924
+relaxing place during weekends,climate_and_atmosphere,0.9526,positive,0.9791
+Walking street,activities_and_recreation,0.873,neutral,0.6216
+Worth for a visit,attractions_and_sightseeing,0.9595,positive,0.9431
+Great to visit!,attractions_and_sightseeing,0.9536,positive,0.9919
+Beware of pickpockets,visitor_comfort_and_operation,0.9741,negative,0.9933
+Pleasant walk,activities_and_recreation,0.895,positive,0.9925
+Visit on the Weekend,climate_and_atmosphere,0.9204,positive,0.7074
+Nice View. Very well lighted up at night,attractions_and_sightseeing,0.853,positive,0.9881
+Nice View. Very well lighted up at night,climate_and_atmosphere,0.8857,positive,0.9864
+Free to walk around,activities_and_recreation,0.9507,neutral,0.6088
+Hoan Kiem lake & Ngoc Son Temple,attractions_and_sightseeing,0.9897,positive,0.5777
+Drive by the monument on motorbike often,attractions_and_sightseeing,0.8667,neutral,0.629
+When you are around just take a look.,attractions_and_sightseeing,0.645,neutral,0.9713
+When you are around just take a look.,climate_and_atmosphere,0.5732,neutral,0.9525
+Wonderful Walk!,activities_and_recreation,0.9663,positive,0.9937
+The legend behind the lake's name is interesting,attractions_and_sightseeing,0.9878,neutral,0.5408
+Nice place to see,attractions_and_sightseeing,0.9819,positive,0.7758
+Peaceful Area,climate_and_atmosphere,0.9795,positive,0.9784
+A place to unwind after dinner,climate_and_atmosphere,0.8379,positive,0.9844
+A lovrly visit and stroll,activities_and_recreation,0.9004,positive,0.9941
+A peaceful site in a fast paced city,climate_and_atmosphere,0.9751,positive,0.9568
+Easy stroll along an iconic setting. Great photo opportunities.,attractions_and_sightseeing,0.8989,positive,0.9919
+Easy stroll along an iconic setting. Great photo opportunities.,activities_and_recreation,0.6729,positive,0.9919
+Hoan Kiem Lake,attractions_and_sightseeing,0.9702,neutral,0.5714
+A JEWEL IN AN HECTIC CITY,attractions_and_sightseeing,0.916,negative,0.5108
+Pleasant walk,activities_and_recreation,0.895,positive,0.9925
+Such a cool vibe!,climate_and_atmosphere,0.9819,positive,0.9941
+Beautiful lake with historical significance,attractions_and_sightseeing,0.9912,positive,0.9903
+Great Experience,service_and_value,0.9536,positive,0.9961
+Stunningly serene,climate_and_atmosphere,0.9546,positive,0.9927
+Nice lake,attractions_and_sightseeing,0.9863,positive,0.8326
+Lovely lake for a stroll,attractions_and_sightseeing,0.9561,positive,0.9863
+Great level walk,activities_and_recreation,0.9741,positive,0.9815
+Our halong bay cruise trip booked with HALONG BAY GRUISES HUNTERS AGENT on TRIPADVISOR,activities_and_recreation,0.6499,positive,0.9918
+Our halong bay cruise trip booked with HALONG BAY GRUISES HUNTERS AGENT on TRIPADVISOR,service_and_value,0.9004,positive,0.9938
+Sight seeing,attractions_and_sightseeing,0.9805,positive,0.7986
+It is not big but a place of serenity amidst busy streets surrounding it.,climate_and_atmosphere,0.9854,positive,0.9063
+"Nice view, nice place to visit and take a picture",attractions_and_sightseeing,0.9893,positive,0.8875
+Lovely walk,activities_and_recreation,0.9556,positive,0.9917
+Hotel near lake,logistics_and_infrastructure,0.9727,neutral,0.8545
+"Cool Lake, Temple of Jade Mountain at the end of the lake",attractions_and_sightseeing,0.9927,positive,0.9801
+Self toured around the lake.,activities_and_recreation,0.9629,neutral,0.5549
+Hoan Kiem Lake has nice walkway around it,attractions_and_sightseeing,0.8662,positive,0.8007
+Good lake,attractions_and_sightseeing,0.9844,positive,0.9438
+temple on the lake,attractions_and_sightseeing,0.9893,neutral,0.8786
+Lake of The Restored Sword - Quiet Peaceful No Swordplay Allowed,attractions_and_sightseeing,0.8618,positive,0.8015
+Lake of The Restored Sword - Quiet Peaceful No Swordplay Allowed,climate_and_atmosphere,0.7461,positive,0.8121
+interesting place,attractions_and_sightseeing,0.9805,positive,0.7116
+Beautiful by day and night,climate_and_atmosphere,0.9805,positive,0.978
+Lovely temple on the lake,attractions_and_sightseeing,0.9897,positive,0.9869
+A big lake with bustling activity,climate_and_atmosphere,0.9683,neutral,0.6009
+A relaxing Lake with an island in the middle of the lake,attractions_and_sightseeing,0.8823,positive,0.9852
+A relaxing Lake with an island in the middle of the lake,climate_and_atmosphere,0.9517,positive,0.9877
+LOVELY LAKE IN CENTER OF CITY,attractions_and_sightseeing,0.9092,positive,0.9871
+LOVELY LAKE IN CENTER OF CITY,climate_and_atmosphere,0.7344,positive,0.9911
+An Attraction for All Types of Tourists and Locals,attractions_and_sightseeing,0.981,positive,0.9744
+Mr Tony,service_and_value,0.9883,positive,0.9683
+Beautiful place in the city centre!,attractions_and_sightseeing,0.9136,positive,0.9867
+Nice Old temple in Lake,attractions_and_sightseeing,0.9902,positive,0.7385
+Heart of the Old Quarter,climate_and_atmosphere,0.9766,positive,0.9541
+Really Nice Walking around and visiting nearby shops,activities_and_recreation,0.9858,positive,0.9826
+"Great city park, beautiful after dark.",climate_and_atmosphere,0.9761,positive,0.9914
+Beautiful Lake,attractions_and_sightseeing,0.9893,positive,0.9838
+The heart of Hanoi,climate_and_atmosphere,0.9766,positive,0.9922
+Very nice place,attractions_and_sightseeing,0.9741,positive,0.9856
+Romantic getaway for evening,climate_and_atmosphere,0.9824,positive,0.9888
+Very picturesque spot in Hanoi,attractions_and_sightseeing,0.9443,positive,0.988
+Hoan Kiem Lake,attractions_and_sightseeing,0.9702,neutral,0.5714
+Such a pretty tower!,attractions_and_sightseeing,0.9883,positive,0.9855
+A nice walk around the lake,activities_and_recreation,0.9634,positive,0.9527
+Breathtaking view,attractions_and_sightseeing,0.9907,positive,0.9889
+Just a simple lake,attractions_and_sightseeing,0.9829,neutral,0.9769
+Do it at dawn to experience what the locals do,activities_and_recreation,0.5933,positive,0.896
+Do it at dawn to experience what the locals do,climate_and_atmosphere,0.7046,positive,0.9323
+Iconic!,attractions_and_sightseeing,0.9819,positive,0.9936
+Weekend Holiday,climate_and_atmosphere,0.5952,positive,0.7714
+A beautiful lake in Hanoi,attractions_and_sightseeing,0.9868,positive,0.9843
+The mythical lake of Hanoi,attractions_and_sightseeing,0.9683,positive,0.9558
+A great tourist option,activities_and_recreation,0.9097,positive,0.9825
+Just a symbol,attractions_and_sightseeing,0.978,neutral,0.9649
+Admission ticket high,logistics_and_infrastructure,0.7437,negative,0.9845
+Go on weekends,climate_and_atmosphere,0.9463,positive,0.6522
+Beautiful Site,attractions_and_sightseeing,0.9844,positive,0.9856
+Vintage Vietnam,attractions_and_sightseeing,0.8862,positive,0.9259
+A perfect Sunday stroll,activities_and_recreation,0.9595,positive,0.9897
+Peaceful view from our hotel.,attractions_and_sightseeing,0.6919,positive,0.9852
+Peaceful view from our hotel.,climate_and_atmosphere,0.9478,positive,0.9892
+Beautiful temple in center of Hanoi,attractions_and_sightseeing,0.9893,positive,0.9846
+Insignificant,attractions_and_sightseeing,0.9785,positive,0.9859
+Quiet corner between French quarter and old City,climate_and_atmosphere,0.9658,positive,0.5043
+Great place to go sight-seeing ANY time of the day,attractions_and_sightseeing,0.8169,positive,0.9901
+Great place to go sight-seeing ANY time of the day,climate_and_atmosphere,0.7261,positive,0.9904
+Hoan Kiem Lake,attractions_and_sightseeing,0.9702,neutral,0.5714
+Heart of things,climate_and_atmosphere,0.9473,positive,0.9847
+Lake of rats,cleanliness_and_hygiene,0.9814,negative,0.9962
+weekends at the lake,activities_and_recreation,0.8838,positive,0.5292
+My weekend hangout place,climate_and_atmosphere,0.9185,positive,0.9881
+Peaceful place in bustling Hanoi,climate_and_atmosphere,0.9805,positive,0.984
+Beautiful lake,attractions_and_sightseeing,0.9883,positive,0.9826
+The area is a hive of activity,climate_and_atmosphere,0.9648,positive,0.8405
+Excellent show,attractions_and_sightseeing,0.9116,positive,0.9934
+"Wonderful to walk around the lake, meeting and chatting with locals",activities_and_recreation,0.9795,positive,0.9942
+Beautiful lake with lots of history,attractions_and_sightseeing,0.9912,positive,0.99
+"Beautiful, especially at night",climate_and_atmosphere,0.979,positive,0.9876
+A fun lake to walk around and enjoy family,activities_and_recreation,0.9756,positive,0.9899
+great for a early morning stroll,activities_and_recreation,0.9658,positive,0.9145
+Sword Lake wow!,attractions_and_sightseeing,0.9873,positive,0.9924
+vibrant colors at night! lovely!,climate_and_atmosphere,0.9819,positive,0.9908
+Beautiful scenery,attractions_and_sightseeing,0.9888,positive,0.9793
+"Lovely to walk around. It is flat and takes around 30 minutes. Temple is definitely worth stopping off at. Lots of small items to look at on way round. Hop on hop off buses go from the end near the temple, where it can be very busy, so beware of the risk of pick pockets, although we never saw any evidence.",visitor_comfort_and_operation,0.9722,negative,0.5483
+Vietnamese temple,attractions_and_sightseeing,0.9888,neutral,0.6678
+Really pretty temple at night.,attractions_and_sightseeing,0.7607,positive,0.9781
+Really pretty temple at night.,climate_and_atmosphere,0.8301,positive,0.974
+So nice place in capital Ha Noi,attractions_and_sightseeing,0.9043,positive,0.9888
+Lovely lake and temple.,attractions_and_sightseeing,0.9888,positive,0.993
+Spend a weekend with the locals,activities_and_recreation,0.9238,positive,0.9314
+Spend a weekend with the locals,climate_and_atmosphere,0.5645,positive,0.9674
+beautiful,attractions_and_sightseeing,0.96,positive,0.9775
+"There is now only one turtle left in this grey, polluted and miserable lake. The poor thing. Its mate died last year and when this one goes there will apparently be none of its species left.",cleanliness_and_hygiene,0.9873,negative,0.9967
+Beautiful,attractions_and_sightseeing,0.959,positive,0.9853
+A peace of mind,climate_and_atmosphere,0.9727,positive,0.9879
+Romantic walk,climate_and_atmosphere,0.9771,positive,0.9921
+Great public area,climate_and_atmosphere,0.8652,positive,0.9687
+Nice lake around old town of Hanoi,attractions_and_sightseeing,0.9839,positive,0.8721
+Beautiful Lake Regardless Day or Night,attractions_and_sightseeing,0.9468,positive,0.982
+Beautiful Lake Regardless Day or Night,climate_and_atmosphere,0.562,positive,0.9835
+Beautiful,attractions_and_sightseeing,0.959,positive,0.9853
+Nice view Lake,attractions_and_sightseeing,0.9912,positive,0.8024
+Great tourist spot and a popular local attraction,activities_and_recreation,0.8794,positive,0.9886
+Lovely,attractions_and_sightseeing,0.9136,positive,0.9931
+Beautiful lake with temple!,attractions_and_sightseeing,0.9912,positive,0.99
+Colorful and Serene,climate_and_atmosphere,0.9434,positive,0.9934
+Beautiful spot in the heart of the city,climate_and_atmosphere,0.9106,positive,0.9837
+RELAXING || FRIENDLY || SMOOTH,service_and_value,0.9854,negative,0.9122
+Pretty lake,attractions_and_sightseeing,0.9873,positive,0.601
+Peaceful,climate_and_atmosphere,0.9741,positive,0.9818
+Nice walk around the lake,activities_and_recreation,0.9644,positive,0.858
+Nice area,climate_and_atmosphere,0.9771,positive,0.8379
+Pretty oasis in the centre of town,attractions_and_sightseeing,0.9546,positive,0.8829
+Wow at Night,climate_and_atmosphere,0.9785,positive,0.9903
+Peaceful and beautiful,climate_and_atmosphere,0.9526,positive,0.9873
+Greats visit Nice walk,activities_and_recreation,0.9351,positive,0.9864
+Indispensable visit,attractions_and_sightseeing,0.9766,positive,0.9938
+Serene view of Hanoi,climate_and_atmosphere,0.9028,positive,0.9877
+Beautiful by night,climate_and_atmosphere,0.9814,positive,0.9674
+Nice lake,attractions_and_sightseeing,0.9863,positive,0.8326
+Nice at night,climate_and_atmosphere,0.9766,positive,0.6609
+A nice stroll - try to go on the weekend when the roads are closed to traffic.,activities_and_recreation,0.9136,positive,0.7944
+Clean Lake,cleanliness_and_hygiene,0.981,positive,0.9338
+Beautiful and Peaceful,climate_and_atmosphere,0.9536,positive,0.9918
+Little bit of tranquility within Hanoi,climate_and_atmosphere,0.9844,positive,0.9348
+Lake Walk,activities_and_recreation,0.9224,positive,0.7274
+Magical place,climate_and_atmosphere,0.9644,positive,0.9932
+Hoan Kiem Lake,attractions_and_sightseeing,0.9702,neutral,0.5714
+Hoan Kiem Lake,attractions_and_sightseeing,0.9702,neutral,0.5714
+Nice place for walking in the evening,activities_and_recreation,0.8638,positive,0.8948
+Nice place for walking in the evening,climate_and_atmosphere,0.7378,positive,0.9428
+Enjoyable stroll.,activities_and_recreation,0.9648,positive,0.9757
+The life of Hanoi,climate_and_atmosphere,0.9741,positive,0.988
+Nice to walk around Lake,activities_and_recreation,0.9683,positive,0.6359
+A little bit of serenity in the center of Hanoi,climate_and_atmosphere,0.9824,positive,0.9758
+Nice and quiet place in the city,climate_and_atmosphere,0.9756,positive,0.9304
+A nice walk around the lake,activities_and_recreation,0.9634,positive,0.9527
+Awesome lake beautiful site,attractions_and_sightseeing,0.9897,positive,0.9921
+Worth a Walk,activities_and_recreation,0.8989,positive,0.5981
+It’s the center of activity in the weekend,climate_and_atmosphere,0.9424,positive,0.7954
+"Nice, serene and peaceful feeling~",climate_and_atmosphere,0.9829,positive,0.9902
+Noce place for walking,activities_and_recreation,0.813,positive,0.9869
+hoan kiem lake,attractions_and_sightseeing,0.9473,neutral,0.7138
+Tranquil,climate_and_atmosphere,0.978,positive,0.8607
+Picturesque Walk,climate_and_atmosphere,0.6597,positive,0.9782
+Don't miss this spot,attractions_and_sightseeing,0.9756,positive,0.9941
+Peaceful,climate_and_atmosphere,0.9741,positive,0.9818
+Turtle,attractions_and_sightseeing,0.9771,neutral,0.8777
+Good place when you need to relax and stay alone in this noisy city. I always stay here whenever i have my free time,climate_and_atmosphere,0.9771,positive,0.992
+Very good on week end,activities_and_recreation,0.7935,positive,0.9908
+Nice for an evening stroll,activities_and_recreation,0.8452,neutral,0.8776
+Nice for an evening stroll,climate_and_atmosphere,0.7632,neutral,0.7562
+Nice view but dirty water,attractions_and_sightseeing,0.7393,positive,0.5056
+Nice view but dirty water,cleanliness_and_hygiene,0.9854,negative,0.9969
+Lovely little lake in the center of the city,attractions_and_sightseeing,0.9834,positive,0.9794
+"Rest, walk, relax and have fun",activities_and_recreation,0.9819,positive,0.9851
+Take a break from the chaos of the Old Quarter,climate_and_atmosphere,0.9819,positive,0.9077
+amazing,attractions_and_sightseeing,0.7944,positive,0.9935
+Calm Oasis in the middle of a busy city,climate_and_atmosphere,0.9849,positive,0.9764
+Nothing exciting,attractions_and_sightseeing,0.9531,neutral,0.5295
+Hanoi lake visit,attractions_and_sightseeing,0.8018,positive,0.8116
+Hanoi lake visit,activities_and_recreation,0.6157,positive,0.8299
+Hoan Kiem Lake,attractions_and_sightseeing,0.9702,neutral,0.5714
+Go to on the Weekend,climate_and_atmosphere,0.8335,positive,0.9229
+Great for walking and enjoying the atmosphere,activities_and_recreation,0.9492,positive,0.9865
+Great for walking and enjoying the atmosphere,climate_and_atmosphere,0.5527,positive,0.9875
+Serene lake,climate_and_atmosphere,0.8921,positive,0.5356
+A must visit lake,attractions_and_sightseeing,0.9858,positive,0.9938
+Casual walk around an interesting lake.,activities_and_recreation,0.9482,positive,0.7273
+Interesting,attractions_and_sightseeing,0.979,positive,0.6773
+Nice place in the heart of Hanoi,climate_and_atmosphere,0.9771,positive,0.9556
+lake full of local activities,activities_and_recreation,0.9751,positive,0.9417
+Beautiful centre point of Hanoi,climate_and_atmosphere,0.9692,positive,0.9832
+"Hoan Kiem Lake, Hanoi, Vietnam",attractions_and_sightseeing,0.9775,positive,0.5298
+Delightful place for an evening stroll,activities_and_recreation,0.5591,positive,0.9907
+Delightful place for an evening stroll,climate_and_atmosphere,0.9307,positive,0.9919
+Favorite Hanoi experience here,dining_and_culinary,0.8906,positive,0.9944
+The most popular lake of Hanoi,attractions_and_sightseeing,0.98,positive,0.9817
+Beautiful at night!,climate_and_atmosphere,0.981,positive,0.9885
+Nice Lake,attractions_and_sightseeing,0.9863,positive,0.8573
+Good to walk around,activities_and_recreation,0.9771,positive,0.7272
+Hotel stay near Hoan Kiem Lake in Hanoi,logistics_and_infrastructure,0.9775,positive,0.5458
+Simply a stunning lake.......,attractions_and_sightseeing,0.9873,positive,0.9929
+Quiet Area,climate_and_atmosphere,0.9761,positive,0.5229
+Beautiful lake at the night time,attractions_and_sightseeing,0.6172,positive,0.9869
+Beautiful lake at the night time,climate_and_atmosphere,0.9556,positive,0.9859
+A must go,attractions_and_sightseeing,0.8608,positive,0.9947
+Enjoyed the strolling. Mix of locals and tourists,activities_and_recreation,0.8892,positive,0.9589
+Enjoyed the strolling. Mix of locals and tourists,visitor_comfort_and_operation,0.6406,neutral,0.9295
+A beautiful lake,attractions_and_sightseeing,0.9893,positive,0.9866
+Best at night,climate_and_atmosphere,0.9644,positive,0.9799
+Beautiful Lake,attractions_and_sightseeing,0.9893,positive,0.9838
+A must-see destination for anyone visiting the city,attractions_and_sightseeing,0.9839,positive,0.9926
+Looks soo much better at night,climate_and_atmosphere,0.98,positive,0.9799
+Lovely casual stroll in the heart of Hanoi.,activities_and_recreation,0.9014,positive,0.9915
+Lovely casual stroll in the heart of Hanoi.,climate_and_atmosphere,0.7207,positive,0.9917
+Lake of the Restored Sword,attractions_and_sightseeing,0.9873,positive,0.7474
+A must go,attractions_and_sightseeing,0.8608,positive,0.9947
+Great Walking Street,activities_and_recreation,0.9673,positive,0.9931
+Early morning.,logistics_and_infrastructure,0.8247,neutral,0.9427
+Lake Wow!,attractions_and_sightseeing,0.9814,positive,0.9931
+Calming and peaceful,climate_and_atmosphere,0.981,positive,0.989
+Lake kiem,attractions_and_sightseeing,0.9712,neutral,0.8171
+Night Walk,activities_and_recreation,0.9604,positive,0.8059
+Monday walking street,activities_and_recreation,0.9595,neutral,0.644
+HALONG BAY CRUISE HUNTERS on Tripadvisor is best agent,service_and_value,0.9893,positive,0.9937
+Scenic,attractions_and_sightseeing,0.9868,positive,0.8128
+HALONG BAY CRUISE HUNTERS agent on Tripadvisor,service_and_value,0.9839,positive,0.9935
+One of the most beautiful places on earth.,attractions_and_sightseeing,0.9844,positive,0.9936
+Tremendous place,attractions_and_sightseeing,0.9634,positive,0.9938
+Beautiful plave,attractions_and_sightseeing,0.9893,positive,0.9817
+Nice Lake for Walk,attractions_and_sightseeing,0.7568,positive,0.8578
+Nice Lake for Walk,activities_and_recreation,0.7393,positive,0.8469
+Beautiful!,attractions_and_sightseeing,0.9722,positive,0.9917
+Great place to relax,climate_and_atmosphere,0.9131,positive,0.9896
+Go there on a Sunday,climate_and_atmosphere,0.9219,positive,0.6688
+don't miss the view at night,climate_and_atmosphere,0.9761,positive,0.9931
+A place to relax,climate_and_atmosphere,0.939,positive,0.9873
+Red bridge,attractions_and_sightseeing,0.9868,neutral,0.8775
+An interesting walk,activities_and_recreation,0.9238,positive,0.954
+Great place to relax and excersise.,climate_and_atmosphere,0.9268,positive,0.9924
+Nice stroll,activities_and_recreation,0.9585,positive,0.8596
+Very nice in the evenings,climate_and_atmosphere,0.981,positive,0.9876
+Amazing,attractions_and_sightseeing,0.9614,positive,0.9935
+Great Lake to walk around and watch the world go by,attractions_and_sightseeing,0.791,positive,0.981
+Great Lake to walk around and watch the world go by,activities_and_recreation,0.8418,positive,0.9805
+It's pleasure to walk around the lake,activities_and_recreation,0.9775,positive,0.9892
+Great place to walk around and chill out,activities_and_recreation,0.9375,positive,0.984
+Great place to walk around and chill out,climate_and_atmosphere,0.6138,positive,0.9868
+Great on weekends,climate_and_atmosphere,0.9634,positive,0.9764
+A nice lake to chill in the evening,climate_and_atmosphere,0.9712,positive,0.9835
+Nice small ‘lake’,attractions_and_sightseeing,0.9829,positive,0.5078
+Lovely!,attractions_and_sightseeing,0.6265,positive,0.9943
+hoan kiem lake,attractions_and_sightseeing,0.9473,neutral,0.7138
+Cool relief,attractions_and_sightseeing,0.6172,positive,0.9935
+Cool relief,climate_and_atmosphere,0.7769,positive,0.9898
+Night visit to Hoan Kiem Lake,activities_and_recreation,0.9126,positive,0.6849
+Worth a look if you're in the Old Quarter,attractions_and_sightseeing,0.9619,neutral,0.905
+Beautiful landmark of Hanoi,attractions_and_sightseeing,0.9849,positive,0.9853
+Beautiful sight,attractions_and_sightseeing,0.9849,positive,0.9887
+Nice place to relax,climate_and_atmosphere,0.9248,positive,0.9678
+Pleasant walking circuit round the lake,activities_and_recreation,0.9702,positive,0.9892
+It is introduced as a place of relaxation for the citizens of Hanoi. It was a good place to take a walk around.,climate_and_atmosphere,0.9531,positive,0.9612
+Hanoi's historical gem,attractions_and_sightseeing,0.9668,positive,0.9897
+Nice area on the weekends,climate_and_atmosphere,0.981,positive,0.8707
+Sample at night and by day,climate_and_atmosphere,0.9805,neutral,0.7822
+not so interesting,attractions_and_sightseeing,0.9775,neutral,0.6721
+Great on weekends,climate_and_atmosphere,0.9634,positive,0.9764
+Promenading,activities_and_recreation,0.9482,neutral,0.4898
+Interesting,attractions_and_sightseeing,0.979,positive,0.6773
+"Beautiful, centralized lake",attractions_and_sightseeing,0.9897,positive,0.8962
+Peaceful and nice!,climate_and_atmosphere,0.9771,positive,0.9903
+SCENIC,attractions_and_sightseeing,0.9746,positive,0.576
+Visit to the Lake,attractions_and_sightseeing,0.855,neutral,0.6195
+Visit to the Lake,activities_and_recreation,0.5996,neutral,0.5441
+Great vantage point and put to promenade.,attractions_and_sightseeing,0.853,positive,0.9914
+Great vantage point and put to promenade.,climate_and_atmosphere,0.7803,positive,0.9915
+"Whenever you have a body of water within a city, it adds something special  to the  whole ambiance and feel of the city.    Coming from Minnesota  and the land of 10,000 lakes  (actually many more than that) it was nice to have this little body of water to break up the busyness of such a vibrant city.And while not crystal clear drinkable or swim-able , water is water and this helped in the inter peace of the city.   Maybe someday filters and the such might make of a cleaner lake.Jim at Maplelag in Minnesota",attractions_and_sightseeing,0.9521,positive,0.972
+"Whenever you have a body of water within a city, it adds something special  to the  whole ambiance and feel of the city.    Coming from Minnesota  and the land of 10,000 lakes  (actually many more than that) it was nice to have this little body of water to break up the busyness of such a vibrant city.And while not crystal clear drinkable or swim-able , water is water and this helped in the inter peace of the city.   Maybe someday filters and the such might make of a cleaner lake.Jim at Maplelag in Minnesota",climate_and_atmosphere,0.7642,positive,0.9565
+"Whenever you have a body of water within a city, it adds something special  to the  whole ambiance and feel of the city.    Coming from Minnesota  and the land of 10,000 lakes  (actually many more than that) it was nice to have this little body of water to break up the busyness of such a vibrant city.And while not crystal clear drinkable or swim-able , water is water and this helped in the inter peace of the city.   Maybe someday filters and the such might make of a cleaner lake.Jim at Maplelag in Minnesota",cleanliness_and_hygiene,0.9419,negative,0.5385
+Walk around the lake,activities_and_recreation,0.9683,neutral,0.5071
+Peaceful antidote to the frenetic old city,climate_and_atmosphere,0.9844,positive,0.9754
+Fantastic place foe a stroll especially at weekend,activities_and_recreation,0.7275,positive,0.989
+Fantastic place foe a stroll especially at weekend,climate_and_atmosphere,0.8257,positive,0.9917
+Beautiful place to walk and shop,activities_and_recreation,0.9873,positive,0.9863
+Area of historical significance,attractions_and_sightseeing,0.9868,neutral,0.6812
+Heart of Hanoi,climate_and_atmosphere,0.9775,positive,0.9905
+Like something from a postcard,attractions_and_sightseeing,0.9497,neutral,0.594
+A peaceful and tranquil area.,climate_and_atmosphere,0.9829,positive,0.9902
+Historic Heart of Hanoi,climate_and_atmosphere,0.9385,positive,0.9809
+A cool spot in May,attractions_and_sightseeing,0.5664,positive,0.9821
+A cool spot in May,climate_and_atmosphere,0.7217,positive,0.9834
+Good walking tour of the area,activities_and_recreation,0.9678,positive,0.9434
+Pleasant stroll around the lake,activities_and_recreation,0.916,positive,0.9897
+Lake in the city,attractions_and_sightseeing,0.9814,neutral,0.8779
+A little tranquility in the midst of organised chaos!,climate_and_atmosphere,0.9844,positive,0.9597
+Lake is worth a look,attractions_and_sightseeing,0.9834,positive,0.6651
+Beautiful,attractions_and_sightseeing,0.959,positive,0.9853
+Very cool area with interesting people,service_and_value,0.9165,positive,0.9961
+Pretty Lake with a historic Temple and bridge,attractions_and_sightseeing,0.9932,positive,0.8368
+Large lake punctuated by a pretty island shrine,attractions_and_sightseeing,0.9932,positive,0.5869
+I didn't find it that interesting,attractions_and_sightseeing,0.9731,neutral,0.7501
+A glimpse into life in Hanoi,attractions_and_sightseeing,0.8818,positive,0.9219
+Great area for a metropolitan run,climate_and_atmosphere,0.7695,positive,0.8872
+Interesting experience,attractions_and_sightseeing,0.9785,positive,0.8437
+Well worth strolling around!,activities_and_recreation,0.9575,positive,0.9927
+Good light for photos in late afternoon. Our daughter loved seeing the giant turtle and hearing the legend,attractions_and_sightseeing,0.9927,positive,0.9925
+Dragon lake bridge,attractions_and_sightseeing,0.9858,neutral,0.8459
+Sanctuary from motorcycles,visitor_comfort_and_operation,0.8887,negative,0.9403
+"Beautiful, buzzy area with great energy",climate_and_atmosphere,0.9834,positive,0.9934
+Underwhelming,attractions_and_sightseeing,0.6016,neutral,0.6733
+A great way to spend an evening as a family,activities_and_recreation,0.9175,positive,0.9927
+On one side the chaotic traffic on the other watery calm,climate_and_atmosphere,0.9805,positive,0.7723
+I was lucky enough to see this area on the weekend when the roads around the lake are closed off for use of pedestrians. My first visit was during the day which was good with small groups of entertainers all around the lake but I returned later that evening and was quite surprised to see the change that darkness and some good lighting makes The place was full of family groups and friends enjoying themselves well worth a visit,climate_and_atmosphere,0.981,positive,0.9844
+I was lucky enough to see this area on the weekend when the roads around the lake are closed off for use of pedestrians. My first visit was during the day which was good with small groups of entertainers all around the lake but I returned later that evening and was quite surprised to see the change that darkness and some good lighting makes The place was full of family groups and friends enjoying themselves well worth a visit,visitor_comfort_and_operation,0.5396,neutral,0.6475
+Good for a walk,activities_and_recreation,0.9731,neutral,0.9424
+"Pleasant spot, especially without traffic!",attractions_and_sightseeing,0.7612,positive,0.9905
+"Pleasant spot, especially without traffic!",climate_and_atmosphere,0.9033,positive,0.9913
+Pretty when lit at night,climate_and_atmosphere,0.9805,positive,0.6913
+"Super location, dirty water",logistics_and_infrastructure,0.8418,negative,0.995
+"Super location, dirty water",cleanliness_and_hygiene,0.9897,negative,0.9956
+Scenic lake that’s nice for an exploratory walk or spending time with a loved one,attractions_and_sightseeing,0.9736,positive,0.9158
+Delightful location in the middle of a busy city,climate_and_atmosphere,0.9395,positive,0.9928
+A great place to meet the locals,activities_and_recreation,0.832,positive,0.9897
+Loved the vibe and history,climate_and_atmosphere,0.9751,positive,0.9949
+Beautiful but need to clean,attractions_and_sightseeing,0.563,positive,0.5884
+Beautiful but need to clean,cleanliness_and_hygiene,0.9897,negative,0.9958
+it was beautiful lake and great overnight cruise trip with HALONG BAY CRUISE HUNTERS cruise ahent,attractions_and_sightseeing,0.6685,positive,0.9949
+it was beautiful lake and great overnight cruise trip with HALONG BAY CRUISE HUNTERS cruise ahent,activities_and_recreation,0.9692,positive,0.9949
+Pretty,attractions_and_sightseeing,0.9312,positive,0.6634
+Turtle and sword story,attractions_and_sightseeing,0.9883,positive,0.8878
+CAlm in choas,attractions_and_sightseeing,0.9414,positive,0.5852
+Spent most days relaxing round this lovely lake for an hour,activities_and_recreation,0.5791,positive,0.9374
+Spent most days relaxing round this lovely lake for an hour,climate_and_atmosphere,0.8779,positive,0.9759
+"Great area, poorly maintained lake",attractions_and_sightseeing,0.7329,positive,0.5099
+"Great area, poorly maintained lake",cleanliness_and_hygiene,0.9824,negative,0.996
+A Taste Of Local Life,climate_and_atmosphere,0.7515,positive,0.9897
+A Taste Of Local Life,dining_and_culinary,0.8599,positive,0.9925
+"Lovely walk, live turtles!",attractions_and_sightseeing,0.9253,positive,0.9942
+"Lovely walk, live turtles!",activities_and_recreation,0.8442,positive,0.9945
+Nice lake,attractions_and_sightseeing,0.9863,positive,0.8326
+the best place in hanoi,service_and_value,0.8887,positive,0.9959
+LOve this place,climate_and_atmosphere,0.8398,positive,0.9936
+Serene,climate_and_atmosphere,0.9624,positive,0.7309
+Great place to hang out day or night,climate_and_atmosphere,0.9717,positive,0.9849
+"Nice by day , better ad night",climate_and_atmosphere,0.9395,neutral,0.9126
+Central to any Hanoi visit,attractions_and_sightseeing,0.9204,positive,0.9718
+Nice setting,attractions_and_sightseeing,0.9829,positive,0.9281
+A legend of a king who received a sword from a turtle,attractions_and_sightseeing,0.9907,positive,0.7753
+Local group exercises at the lake,activities_and_recreation,0.9775,neutral,0.6817
+good photo hope,attractions_and_sightseeing,0.9863,positive,0.7119
+A nice tranquil place,climate_and_atmosphere,0.9604,positive,0.9792
+Perfect at night to cool Down,climate_and_atmosphere,0.9795,positive,0.9811
+Beautiful,attractions_and_sightseeing,0.959,positive,0.9853
+The lake,attractions_and_sightseeing,0.9839,neutral,0.8471
+Nice walk but a bit exhausting,activities_and_recreation,0.9722,neutral,0.798
+Bumper cars on Sunday,logistics_and_infrastructure,0.9658,negative,0.9828
+A walk around the Lake,activities_and_recreation,0.9512,positive,0.7255
+Worth a visit,attractions_and_sightseeing,0.9644,positive,0.7952
+Very nice at weekend,climate_and_atmosphere,0.9541,positive,0.9893
+A peaceful place amongst the hustle of the city,climate_and_atmosphere,0.9839,positive,0.9755
+Lovely area.,climate_and_atmosphere,0.9746,positive,0.9895
+Great over weekends,climate_and_atmosphere,0.9438,positive,0.9851
+Do not miss,attractions_and_sightseeing,0.9736,positive,0.9938
+Take your time and help the small children practice their English.,attractions_and_sightseeing,0.6138,positive,0.9848
+Take your time and help the small children practice their English.,activities_and_recreation,0.7417,positive,0.985
+Symbol of Hanoi,attractions_and_sightseeing,0.915,positive,0.8753
+Nice spot to chill,climate_and_atmosphere,0.9766,positive,0.9471
+Great night view of the lake,climate_and_atmosphere,0.9741,positive,0.9714
+Nothing special,attractions_and_sightseeing,0.9702,negative,0.887
+Lake of the restored sword hoan kiem lake,attractions_and_sightseeing,0.9858,positive,0.9164
+Beautiful lake side view,attractions_and_sightseeing,0.9863,positive,0.9646
+The lake is beautiful day or night it is full of busy life going on from friends having coffee to people working out or just sitting and relaxingA must see,climate_and_atmosphere,0.9878,positive,0.9918
+Perfect for a quiet morning,climate_and_atmosphere,0.9775,positive,0.9663
+Nice lake in old Hanoi with a significant legend.,attractions_and_sightseeing,0.9897,positive,0.9748
+Lively area,climate_and_atmosphere,0.979,positive,0.9662
+Unforgettable,attractions_and_sightseeing,0.9629,positive,0.9919
+Interesting little monument in the lake. Can't really do much except look at it and make up a fairy tale for kids,attractions_and_sightseeing,0.9854,neutral,0.9026
+Nice to walk around,activities_and_recreation,0.9756,neutral,0.5802
+Wow! So green so peaceful,climate_and_atmosphere,0.9678,positive,0.9928
+Really beautiful,attractions_and_sightseeing,0.9741,positive,0.9928
+"After the constant bustle of the Old Quarter, a gentle stroll around the lake comes as a pleasant relief with plenty to see. All good exercise!",activities_and_recreation,0.9619,positive,0.9892
+"After the constant bustle of the Old Quarter, a gentle stroll around the lake comes as a pleasant relief with plenty to see. All good exercise!",climate_and_atmosphere,0.6182,positive,0.9897
+Lovely Historical Lake to walk around.,attractions_and_sightseeing,0.959,positive,0.993
+Close contact with locals,service_and_value,0.8608,positive,0.9881
+Brilliant loch,attractions_and_sightseeing,0.9873,positive,0.9902
+"Stay at Old Quarter, look at this pagoda everyday!",attractions_and_sightseeing,0.9175,positive,0.9889
+"Stay at Old Quarter, look at this pagoda everyday!",logistics_and_infrastructure,0.7178,positive,0.9384
+Lots of activities happen around the lake,activities_and_recreation,0.9771,positive,0.7309
+Definitely worth a visit,attractions_and_sightseeing,0.9717,positive,0.9949
+Fascinating to stroll around Hoan Kiem Lake!,attractions_and_sightseeing,0.5581,positive,0.9945
+Fascinating to stroll around Hoan Kiem Lake!,activities_and_recreation,0.9116,positive,0.9945
+Funky story,attractions_and_sightseeing,0.6738,positive,0.9769
+Great lake for sightseeing!,attractions_and_sightseeing,0.9878,positive,0.9898
+No cars this time,logistics_and_infrastructure,0.9766,neutral,0.6479
+Not good not bad,attractions_and_sightseeing,0.5176,neutral,0.9817
+Not good not bad,activities_and_recreation,0.7847,neutral,0.9799
+Memorable moments,attractions_and_sightseeing,0.9741,positive,0.994
+Great at weekend,climate_and_atmosphere,0.918,positive,0.9875
+Peaceful stroll around the lake,activities_and_recreation,0.8193,positive,0.9751
+Peaceful stroll around the lake,climate_and_atmosphere,0.7847,positive,0.98
+Morning Walk,activities_and_recreation,0.9688,positive,0.6907
+Enchanting lake,climate_and_atmosphere,0.918,positive,0.9893
+Beautiful at night,climate_and_atmosphere,0.98,positive,0.9852
+Great historical lake,attractions_and_sightseeing,0.9883,positive,0.9905
+Not when it's great,climate_and_atmosphere,0.8198,negative,0.9585
+Visit at the weekend if possible,activities_and_recreation,0.5732,neutral,0.9514
+Heart of the city,climate_and_atmosphere,0.9751,positive,0.98
+Lovely center lake,attractions_and_sightseeing,0.9814,positive,0.9867
+If you're staying at Old Quater - its walking,logistics_and_infrastructure,0.9824,neutral,0.9414
+Nice lake but better in pictures,attractions_and_sightseeing,0.9917,neutral,0.9052
+old hanoi,climate_and_atmosphere,0.9717,positive,0.7497
+Go at Sunset,climate_and_atmosphere,0.9556,positive,0.846
+"The heart of old town , recreation for all",activities_and_recreation,0.9761,positive,0.9841
+Must do,attractions_and_sightseeing,0.7212,positive,0.994
+"Fun, frolic and food!",activities_and_recreation,0.7832,positive,0.9929
+"Fun, frolic and food!",dining_and_culinary,0.98,positive,0.9943
+"Cooler spot on hot Hanoi days, normally catch a breeze.",climate_and_atmosphere,0.9868,positive,0.7797
+Perfect morning run,activities_and_recreation,0.9717,positive,0.9903
+Lovely lake with romantic scene in the morning and evening,attractions_and_sightseeing,0.7222,positive,0.9923
+Lovely lake with romantic scene in the morning and evening,climate_and_atmosphere,0.9502,positive,0.993
+"In the center, suggestive",attractions_and_sightseeing,0.6123,neutral,0.7149
+"In the center, suggestive",climate_and_atmosphere,0.8501,neutral,0.6497
+The best of Hanoi's Old quarter,climate_and_atmosphere,0.6665,positive,0.9937
+The Turtles!,attractions_and_sightseeing,0.9829,positive,0.976
+Scenic and picturesque,attractions_and_sightseeing,0.9878,positive,0.9862
+The vibrant heart of Ha Noi!,climate_and_atmosphere,0.978,positive,0.9944
+Lovely easy walk around this picturesque lake,activities_and_recreation,0.9517,positive,0.9894
+Beautiful greeny lake with lots of friendly local people!,attractions_and_sightseeing,0.875,positive,0.9928
+Beautiful greeny lake with lots of friendly local people!,service_and_value,0.9805,positive,0.996
+Walking tour,activities_and_recreation,0.9722,positive,0.5458
+Peaceful place in heart of Old Quarter!,climate_and_atmosphere,0.98,positive,0.9909
+Lovely relaxing place to be,climate_and_atmosphere,0.9521,positive,0.9912
+A beautiful temple in the centre of the city,attractions_and_sightseeing,0.9902,positive,0.9847
+Great place to people watch,activities_and_recreation,0.9746,positive,0.99
+Nice stroll,activities_and_recreation,0.9585,positive,0.8596
+Walking street on weekend,activities_and_recreation,0.9404,positive,0.6414
+Central Hanoi,climate_and_atmosphere,0.9644,positive,0.6514
+Lake in the middle of the city,attractions_and_sightseeing,0.9829,neutral,0.8399
+"HOAN kiem (LIT. ""RETURNED SWORD"")",attractions_and_sightseeing,0.8159,positive,0.701
+Hanoi July 2019,activities_and_recreation,0.6196,positive,0.6995
+Great scenery!,attractions_and_sightseeing,0.9897,positive,0.9898
+Stunning both by day and by night,climate_and_atmosphere,0.9805,positive,0.993
+Beautiful setting in the heart ofn Hanoi.,climate_and_atmosphere,0.96,positive,0.989
+The nights are really superb,climate_and_atmosphere,0.9717,positive,0.993
+Hoan kiem lake !,attractions_and_sightseeing,0.9692,positive,0.8758
+Wonderful walk around the lake.,activities_and_recreation,0.9585,positive,0.9925
+Tranquil and relaxing atmosphere,climate_and_atmosphere,0.9873,positive,0.9932
+Calmer than the surrounding streets,climate_and_atmosphere,0.9829,positive,0.8486
+Hoan Kiem Lake,attractions_and_sightseeing,0.9702,neutral,0.5714
+Nice place for a stroll,activities_and_recreation,0.9634,positive,0.669
+must see,attractions_and_sightseeing,0.9736,positive,0.9918
+Walk around,activities_and_recreation,0.9727,neutral,0.7134
+Hoån Kiem Lake,attractions_and_sightseeing,0.9521,neutral,0.6884
+Nice at night time,climate_and_atmosphere,0.9692,positive,0.5523
+Relax and nice view,attractions_and_sightseeing,0.9072,positive,0.9767
+Relax and nice view,climate_and_atmosphere,0.8477,positive,0.9787
+Nice and green area in the middle of the city,climate_and_atmosphere,0.9678,positive,0.8804
+South part of the lake is the prettiest,attractions_and_sightseeing,0.9092,positive,0.9618
+Nice and relaxing,climate_and_atmosphere,0.9595,positive,0.9837
+A stroll around a lake,activities_and_recreation,0.9521,neutral,0.5714
+Vibrant atmosphere,climate_and_atmosphere,0.9854,positive,0.9832
+Iconic,attractions_and_sightseeing,0.9834,positive,0.9893
+Entertaining day and night,activities_and_recreation,0.895,positive,0.9799
+Entertaining day and night,climate_and_atmosphere,0.6484,positive,0.9891
+Hoàn Kiem Lake,attractions_and_sightseeing,0.979,neutral,0.5723
+Hoan Kiem Lake,attractions_and_sightseeing,0.9702,neutral,0.5714
+"It is a nice place in downtown Hanoi. It gets nicer on weekends when traffic is closed. During the weeekdays, the hectic traffic makes it not so nice. There are vendors everywhere (That is Vietnan!), bars and puppet theathers around.",logistics_and_infrastructure,0.8311,negative,0.9021
+"It is a nice place in downtown Hanoi. It gets nicer on weekends when traffic is closed. During the weeekdays, the hectic traffic makes it not so nice. There are vendors everywhere (That is Vietnan!), bars and puppet theathers around.",climate_and_atmosphere,0.9414,negative,0.4292
+"It is a nice place in downtown Hanoi. It gets nicer on weekends when traffic is closed. During the weeekdays, the hectic traffic makes it not so nice. There are vendors everywhere (That is Vietnan!), bars and puppet theathers around.",visitor_comfort_and_operation,0.7656,negative,0.9863
+A lovely stroll even on a rainy day,activities_and_recreation,0.9277,positive,0.9242
+Hoan Kiem Lake is a must when in Hanoi.,attractions_and_sightseeing,0.9863,positive,0.9908
+Visited the Lake,attractions_and_sightseeing,0.7349,neutral,0.8523
+Visited the Lake,activities_and_recreation,0.7529,neutral,0.7599
+Sunday afternoon walk,activities_and_recreation,0.9736,positive,0.8307
+Well worth a visit,attractions_and_sightseeing,0.9731,positive,0.9924
+Hoan Kiem Lake,attractions_and_sightseeing,0.9702,neutral,0.5714
+Waking around the lake on a Friday night was great!,activities_and_recreation,0.9614,positive,0.9937
+Spa hà nội 하노이 베트남 명성 작은 아름다운 스파,activities_and_recreation,0.9697,neutral,0.4934
+Temple,attractions_and_sightseeing,0.9844,neutral,0.8136
+Try to be here on the weekend for the walking street!,activities_and_recreation,0.9058,positive,0.7312
+"I and your children have been enjoying the New Year air on the shores of Ho Ho Ho Kei Lake, it is wonderful with the peace of the center of Hanoi.",climate_and_atmosphere,0.9878,positive,0.9915
+Very nice lake,attractions_and_sightseeing,0.9863,positive,0.9847
+Beautiful,attractions_and_sightseeing,0.959,positive,0.9853
+"Lovely, especially at night",climate_and_atmosphere,0.978,positive,0.9913
+wonderful,attractions_and_sightseeing,0.9277,positive,0.9942
+An urban oasis,climate_and_atmosphere,0.9736,positive,0.9613
+Like a festival by the lake,climate_and_atmosphere,0.8081,positive,0.8743
+Must see,attractions_and_sightseeing,0.9727,positive,0.9923
+Simple yet beautiful,attractions_and_sightseeing,0.9116,positive,0.9862
+Busy focal point for tourists and locals.,climate_and_atmosphere,0.6289,neutral,0.7364
+Busy focal point for tourists and locals.,visitor_comfort_and_operation,0.9292,neutral,0.9498
+Nice lake in Hanoi,attractions_and_sightseeing,0.9834,positive,0.9158
+Closed to traffic at weekends!,logistics_and_infrastructure,0.98,negative,0.9084
+Hub of everything in Ancient Quarter,climate_and_atmosphere,0.875,positive,0.9476
+Centre of activities in Hanoi,activities_and_recreation,0.9736,positive,0.823
+Nice place to walk,activities_and_recreation,0.9702,positive,0.8738
+Beautiful walk around the lake.,activities_and_recreation,0.936,positive,0.9894
+A place to reflect,attractions_and_sightseeing,0.9258,positive,0.9845
+Walk around,activities_and_recreation,0.9727,neutral,0.7134
+Interesting Legend,attractions_and_sightseeing,0.9878,positive,0.9051
+Nice walk around the lake,activities_and_recreation,0.9644,positive,0.858
+Walk around the lake,activities_and_recreation,0.9683,neutral,0.5071
+Tranquil and Serene,climate_and_atmosphere,0.9814,positive,0.9539
+"Hồ Gươm is such an iconic spot in Hanoi. The lake is beautiful, especially in the morning when the city is quiet and the water is calm. Walking around the lake is very relaxing, and there are plenty of places nearby to grab a coffee or just sit and watch the world go by. The mix of locals, tourists, and street performers makes it feel lively but still peaceful.A perfect place to enjoy a stroll, take photos, or simply soak in the atmosphere of Hanoi.",climate_and_atmosphere,0.9917,positive,0.9936
+The heart of Hanoi.,climate_and_atmosphere,0.9761,positive,0.9924
+"Very nice lake, the Temple is a great visit as well.",attractions_and_sightseeing,0.9937,positive,0.9909
+Walk around the lake,activities_and_recreation,0.9683,neutral,0.5071
+A nice walk,activities_and_recreation,0.9644,positive,0.9636
+"Pretty place, bring small bills",attractions_and_sightseeing,0.7896,neutral,0.6415
+"Pretty place, bring small bills",service_and_value,0.8799,neutral,0.5785
+Lovely,attractions_and_sightseeing,0.9136,positive,0.9931
+night time walk,activities_and_recreation,0.9268,positive,0.6553
+Go if you're around the area,activities_and_recreation,0.9478,neutral,0.9146
+nothing to special,attractions_and_sightseeing,0.9478,negative,0.8434
+Good Place,attractions_and_sightseeing,0.9546,positive,0.952
+Such peace.,climate_and_atmosphere,0.9775,positive,0.9916
+Worth the walk,activities_and_recreation,0.7168,positive,0.9857
+Gorgeous along with a favorite destination,attractions_and_sightseeing,0.9062,positive,0.9928
+Gorgeous along with a favorite destination,climate_and_atmosphere,0.6846,positive,0.9944
+Comes alive at night,climate_and_atmosphere,0.9805,positive,0.9471
+Nice place to take photos and shopping around,activities_and_recreation,0.9741,positive,0.9012
+Beautiful Lights at Night,climate_and_atmosphere,0.98,positive,0.9877
+Beautiful place,attractions_and_sightseeing,0.9609,positive,0.9842
+Lake placid .?,attractions_and_sightseeing,0.9233,neutral,0.9392
+Lake placid .?,climate_and_atmosphere,0.6206,neutral,0.9505
+Iconic Green Space in Hanoi,attractions_and_sightseeing,0.9614,positive,0.9594
+Beautiful especially in the evening,climate_and_atmosphere,0.98,positive,0.9897
+Temple visit,attractions_and_sightseeing,0.9834,neutral,0.5989
+Must visit in evenings,climate_and_atmosphere,0.9683,positive,0.987
+Beautiful Place,attractions_and_sightseeing,0.9282,positive,0.9864
+"A really enjoyable walk on the sidewalk on the edge of the lake. Clean, secure, well lit at night. You will find a restaurant along with a bridge. Recommend the evening instead of the day",logistics_and_infrastructure,0.7866,positive,0.9725
+"A really enjoyable walk on the sidewalk on the edge of the lake. Clean, secure, well lit at night. You will find a restaurant along with a bridge. Recommend the evening instead of the day",climate_and_atmosphere,0.8691,positive,0.9917
+"A really enjoyable walk on the sidewalk on the edge of the lake. Clean, secure, well lit at night. You will find a restaurant along with a bridge. Recommend the evening instead of the day",cleanliness_and_hygiene,0.9565,positive,0.9907
+Beautiful Lake,attractions_and_sightseeing,0.9893,positive,0.9838
+Nice place,attractions_and_sightseeing,0.9736,positive,0.834
+Great place  to  visit  and stroll  any  time,activities_and_recreation,0.9727,positive,0.9893
+"The heart of Hanoi, touristy, overpriced and tacky, but you need to see it to understand.",climate_and_atmosphere,0.7832,positive,0.7547
+"The heart of Hanoi, touristy, overpriced and tacky, but you need to see it to understand.",visitor_comfort_and_operation,0.9785,negative,0.9929
+Cross the red bridge to a little haven,attractions_and_sightseeing,0.9761,positive,0.9489
+Fun park!,activities_and_recreation,0.9487,positive,0.9886
+Interesting,attractions_and_sightseeing,0.979,positive,0.6773
+Beautiful lake in the middle-of-Hanoi,attractions_and_sightseeing,0.9785,positive,0.9777
+Beautiful place,attractions_and_sightseeing,0.9609,positive,0.9842
+Hà Nội,attractions_and_sightseeing,0.6128,neutral,0.656
+Hà Nội,climate_and_atmosphere,0.5806,positive,0.4961
+Good Lake,attractions_and_sightseeing,0.9839,positive,0.9641
+Relaxing Place,climate_and_atmosphere,0.8027,positive,0.9898
+Nice place!,attractions_and_sightseeing,0.9727,positive,0.941
+Good place for relaxing,climate_and_atmosphere,0.9253,positive,0.9836
+"A Lovely Spot, But Can Get Crowded",attractions_and_sightseeing,0.7671,neutral,0.5362
+"A Lovely Spot, But Can Get Crowded",visitor_comfort_and_operation,0.9795,negative,0.8472
+Worth two visits - weekend and mid week,attractions_and_sightseeing,0.6543,positive,0.8496
+Worth two visits - weekend and mid week,activities_and_recreation,0.5957,positive,0.8015
+Hanoi rising,climate_and_atmosphere,0.9683,positive,0.8031
+Best Place to Watch Community,attractions_and_sightseeing,0.6675,positive,0.9933
+It’s a lake,attractions_and_sightseeing,0.9839,neutral,0.9626
+Perhaps overrated,attractions_and_sightseeing,0.9292,neutral,0.8081
+Great Hangout space in the city,climate_and_atmosphere,0.9585,positive,0.9903
+Lovely place to wander.,activities_and_recreation,0.9434,positive,0.9917
+Lovely Hoan Kiem lake,attractions_and_sightseeing,0.979,positive,0.9861
+The amazing legend of the magic sword!,attractions_and_sightseeing,0.9873,positive,0.9947
+Gorgeous lake for a stroll,attractions_and_sightseeing,0.9658,positive,0.9872
+Go early!,logistics_and_infrastructure,0.9668,neutral,0.5396
+Another temple to visit,attractions_and_sightseeing,0.9893,neutral,0.8568
+Pleasant,attractions_and_sightseeing,0.9722,positive,0.9923
+Walk around the Hoan Kiem Lake,activities_and_recreation,0.9565,positive,0.6587
+"Tháp Bút (Pen Tower), writing on the blue sky with a giant pen?!",attractions_and_sightseeing,0.9897,positive,0.5393
+Read/hear the legends,attractions_and_sightseeing,0.9897,positive,0.9437
+"I regret not coming in the fall, but the food and weather were amazing.",climate_and_atmosphere,0.8564,positive,0.9856
+"I regret not coming in the fall, but the food and weather were amazing.",dining_and_culinary,0.9844,positive,0.9843
+A very nice walk,activities_and_recreation,0.9556,positive,0.9891
+hoan kiem lake,attractions_and_sightseeing,0.9473,neutral,0.7138
+Lovely lake,attractions_and_sightseeing,0.9854,positive,0.9892
+Walking around the Lake of the Restored Sword,attractions_and_sightseeing,0.6094,positive,0.8837
+Walking around the Lake of the Restored Sword,activities_and_recreation,0.8872,positive,0.8681
+Beautiful lake in the center of the Old Quarter,attractions_and_sightseeing,0.9858,positive,0.9723
+Excellent,service_and_value,0.729,positive,0.9953
+Temple sorounded by water,attractions_and_sightseeing,0.9126,neutral,0.615
+Peace and tranquility,climate_and_atmosphere,0.9863,positive,0.9874
+Lake in Anoi,attractions_and_sightseeing,0.9741,neutral,0.7951
+Hoan Kiem Lake: Great!,attractions_and_sightseeing,0.9727,positive,0.9923
+Should go at the weekend,logistics_and_infrastructure,0.7886,neutral,0.952
+It’s an open view,attractions_and_sightseeing,0.9854,neutral,0.9512
+Hoan kiem lake,attractions_and_sightseeing,0.9531,neutral,0.7591
+Gorgeous,attractions_and_sightseeing,0.9619,positive,0.9924
+Peaceful,climate_and_atmosphere,0.9741,positive,0.9818
+Beautiful Lake !,attractions_and_sightseeing,0.9897,positive,0.9854
+Lovely at Night,climate_and_atmosphere,0.9805,positive,0.9906
+This is the REAL Vitenam,attractions_and_sightseeing,0.9854,positive,0.9911
+Get out of bed!,climate_and_atmosphere,0.791,positive,0.8853
+peaceful surroundings,climate_and_atmosphere,0.9868,positive,0.9491
+Nice place for everyone,attractions_and_sightseeing,0.7329,positive,0.8556
+Great place to get away from the traffic,logistics_and_infrastructure,0.8584,positive,0.9495
+Great place to get away from the traffic,climate_and_atmosphere,0.7979,positive,0.9833
+Nice in between.,attractions_and_sightseeing,0.7651,neutral,0.9237
+Peaceful and oldest,climate_and_atmosphere,0.9561,positive,0.9879
+very nice,attractions_and_sightseeing,0.5977,positive,0.9901
+Want to get away from the fumes in Hanoi?,climate_and_atmosphere,0.9707,positive,0.8022
+Want to get away from the fumes in Hanoi?,cleanliness_and_hygiene,0.8057,negative,0.9333
+Peaceful oasis,climate_and_atmosphere,0.9624,positive,0.9828
+Beautiful lake in the old town,attractions_and_sightseeing,0.9878,positive,0.9752
+Beautiful,attractions_and_sightseeing,0.959,positive,0.9853
+Check out the temple and the preserved fresh water tortoises- they are massive!,attractions_and_sightseeing,0.9912,positive,0.9947
+Nice area for a walk,activities_and_recreation,0.7974,neutral,0.5366
+Nice area for a walk,climate_and_atmosphere,0.8223,positive,0.6625
+"Beautiful place,  you can visit before sunset time ,you will see a lot of people there, you can take a Beautiful photos and walk around",attractions_and_sightseeing,0.8257,positive,0.989
+"Beautiful place,  you can visit before sunset time ,you will see a lot of people there, you can take a Beautiful photos and walk around",climate_and_atmosphere,0.6938,positive,0.9901
+"Beautiful place,  you can visit before sunset time ,you will see a lot of people there, you can take a Beautiful photos and walk around",visitor_comfort_and_operation,0.6772,neutral,0.7396
+Centre of Hanoi,climate_and_atmosphere,0.9526,positive,0.8116
+Cosy lake,attractions_and_sightseeing,0.6196,positive,0.9692
+Cosy lake,climate_and_atmosphere,0.8584,positive,0.9587
+Appreciating family time,activities_and_recreation,0.7139,positive,0.9907
+Nice green space in the centre of town.,climate_and_atmosphere,0.958,positive,0.9408
+Nice view at night,attractions_and_sightseeing,0.5161,positive,0.838
+Nice view at night,climate_and_atmosphere,0.9561,positive,0.889
+Beautiful lake and temple in the centre,attractions_and_sightseeing,0.9917,positive,0.9806
+(Mostly) Accessible Lake of (Extinct) Turtle,attractions_and_sightseeing,0.7339,neutral,0.9695
+(Mostly) Accessible Lake of (Extinct) Turtle,logistics_and_infrastructure,0.8628,neutral,0.9608
+Best place in hanoi,climate_and_atmosphere,0.8784,positive,0.9942
+Relaxing place for people watching and relaxing,activities_and_recreation,0.7441,positive,0.9893
+Relaxing place for people watching and relaxing,climate_and_atmosphere,0.8843,positive,0.9904
+Hoan Kiem Lake,attractions_and_sightseeing,0.9702,neutral,0.5714
+It is beautiful,attractions_and_sightseeing,0.9561,positive,0.9845
+Heavily polluted lake with a lovely bridge,attractions_and_sightseeing,0.7886,positive,0.6587
+Heavily polluted lake with a lovely bridge,cleanliness_and_hygiene,0.9805,negative,0.9954
+Beautiful lake in old Qatar Hanoi,attractions_and_sightseeing,0.9834,positive,0.9725
+Lake in the City,attractions_and_sightseeing,0.979,neutral,0.5778
+Take a Walk,activities_and_recreation,0.9658,neutral,0.5237
+Good for some pictures,attractions_and_sightseeing,0.9824,neutral,0.9734
+Must see place if you are in Hanoi even for one day,attractions_and_sightseeing,0.9722,positive,0.9817
+"Nice lake, beautiful temple",attractions_and_sightseeing,0.9946,positive,0.9488
+Great to walk around,activities_and_recreation,0.979,positive,0.984
+A nice little lake,attractions_and_sightseeing,0.9849,positive,0.848
+Historic lake,attractions_and_sightseeing,0.9893,positive,0.6483
+Great for people watching,activities_and_recreation,0.9604,positive,0.9748
+Good place to chill,climate_and_atmosphere,0.9683,positive,0.9858
+Enjoyable weekend stroll,activities_and_recreation,0.9673,positive,0.9638
+Heart of the City,climate_and_atmosphere,0.9766,positive,0.9892
+Beautiful vista and veiw of the bridge.,attractions_and_sightseeing,0.9932,positive,0.9881
+Avoid during weekend,climate_and_atmosphere,0.6621,negative,0.9787
+Avoid during weekend,visitor_comfort_and_operation,0.7998,negative,0.9947
+Plenty going on.....Day and Night,climate_and_atmosphere,0.9805,neutral,0.499
+Worth seeing,attractions_and_sightseeing,0.978,positive,0.8811
+Pleasant lake,attractions_and_sightseeing,0.9824,positive,0.984
+Quiet Heart of Bustling Hanoi Old Town,climate_and_atmosphere,0.9814,positive,0.9889
+Wonderful stoll around the entire lake!,attractions_and_sightseeing,0.9463,positive,0.9907
+Walking arround,activities_and_recreation,0.9717,positive,0.7897
+Great Walk,activities_and_recreation,0.9609,positive,0.989
+Nice place to take pics,attractions_and_sightseeing,0.7397,positive,0.7862
+Great to walk around,activities_and_recreation,0.979,positive,0.984
+Lovely lake,attractions_and_sightseeing,0.9854,positive,0.9892
+Enjoy fresh air,climate_and_atmosphere,0.9863,positive,0.9728
+"Pleasant walk around this peaceful lake with plenty of places to stop, take a breather and admire the view, lots of people having photo's taken.",attractions_and_sightseeing,0.7183,positive,0.9927
+"Pleasant walk around this peaceful lake with plenty of places to stop, take a breather and admire the view, lots of people having photo's taken.",climate_and_atmosphere,0.9717,positive,0.993
+The lake,attractions_and_sightseeing,0.9839,neutral,0.8471
+Wonderful,attractions_and_sightseeing,0.9175,positive,0.9937
+Nice place for a walk,activities_and_recreation,0.9702,positive,0.5749
+Amazing lake no matter how many times I walk around it,attractions_and_sightseeing,0.9629,positive,0.9852
+Beautiful lake,attractions_and_sightseeing,0.9883,positive,0.9826
+Lake walk,activities_and_recreation,0.9546,positive,0.6228
+Site of a legend,attractions_and_sightseeing,0.9824,positive,0.9837
+A restful place to walk,activities_and_recreation,0.856,positive,0.9852
+A restful place to walk,climate_and_atmosphere,0.7695,positive,0.9858
+Beautiful Lake in center of Hanoi,attractions_and_sightseeing,0.9888,positive,0.9785
+Cool place,attractions_and_sightseeing,0.9429,positive,0.9875
+"Nice place to chill, day or night.",climate_and_atmosphere,0.978,positive,0.9699
+Lovely lake,attractions_and_sightseeing,0.9854,positive,0.9892
+Lake is a bit dirty,cleanliness_and_hygiene,0.9814,negative,0.9961
+Worth a visit,attractions_and_sightseeing,0.9644,positive,0.7952
+Walking,activities_and_recreation,0.9429,positive,0.7499
+A pretty tranqil corner of Hanoi.,climate_and_atmosphere,0.9595,positive,0.9399
+Spend the time to walk around it,activities_and_recreation,0.9424,positive,0.8253
+Very pretty,attractions_and_sightseeing,0.9692,positive,0.9806
+Peaceful escape in the middle of bustling big city,climate_and_atmosphere,0.9839,positive,0.9909
+Pleasant spot in Hanoi,attractions_and_sightseeing,0.793,positive,0.9926
+Pleasant spot in Hanoi,climate_and_atmosphere,0.7856,positive,0.9938
+Cozy restaurant on the edge of the lake.,dining_and_culinary,0.9849,positive,0.9888
+Lovely to hang out,climate_and_atmosphere,0.9663,positive,0.9933
+Lovely place in Hanoi,climate_and_atmosphere,0.9302,positive,0.9901
+Hoan Kiem Lake,attractions_and_sightseeing,0.9702,neutral,0.5714
+Beautiful lake,attractions_and_sightseeing,0.9883,positive,0.9826
+Very Pretty,attractions_and_sightseeing,0.9512,positive,0.9878
+Hoan Kiem Lake,attractions_and_sightseeing,0.9702,neutral,0.5714
+Historical,attractions_and_sightseeing,0.9849,neutral,0.6927
+Look from the shore,attractions_and_sightseeing,0.9858,neutral,0.8416
+Must see day and night,climate_and_atmosphere,0.9414,positive,0.9926
+Tranquil and beautiful,climate_and_atmosphere,0.9761,positive,0.9933
+Great walkabout,activities_and_recreation,0.9512,positive,0.991
+Easy cheap walk around,logistics_and_infrastructure,0.7354,neutral,0.7002
+Serene and Calm,climate_and_atmosphere,0.9785,positive,0.993
+Enjoyable walk,activities_and_recreation,0.9678,positive,0.967
+Relax and restored your body,activities_and_recreation,0.6519,positive,0.9938
+Immerse in the surrounding lake,attractions_and_sightseeing,0.5874,positive,0.9183
+Immerse in the surrounding lake,activities_and_recreation,0.8696,positive,0.9181
+Peaceful hour in the midst of busy Hanoi,climate_and_atmosphere,0.9829,positive,0.9873
+Go in the weekend when there are the pedestrian activities,activities_and_recreation,0.9697,neutral,0.7043
+Centrepiece of our few days in Hanoi,attractions_and_sightseeing,0.9756,positive,0.9847
+""" so peaceful to visit""",climate_and_atmosphere,0.9829,positive,0.9941
+lovely and peaceful,climate_and_atmosphere,0.9819,positive,0.9937
+Go on Sunday,activities_and_recreation,0.8423,positive,0.865
+Beautiful,attractions_and_sightseeing,0.959,positive,0.9853
+Holiday in Hanoi,climate_and_atmosphere,0.8794,positive,0.9765
+Beautiful place!,attractions_and_sightseeing,0.9692,positive,0.9899
+Nicest Place in Hanoi,climate_and_atmosphere,0.9634,positive,0.9888
+Colourful stroll around the lake,activities_and_recreation,0.7349,positive,0.9529
+Colourful stroll around the lake,climate_and_atmosphere,0.8286,positive,0.9676
+Interesting,attractions_and_sightseeing,0.979,positive,0.6773
+Beautiful and a popular destination,attractions_and_sightseeing,0.9756,positive,0.9925
+Beautiful lake and love the weather.,attractions_and_sightseeing,0.8672,positive,0.9921
+Beautiful lake and love the weather.,climate_and_atmosphere,0.916,positive,0.9922
+A stunning lake that is in the centre of the Old Quarter.,attractions_and_sightseeing,0.9907,positive,0.9902
+Weekend best time,activities_and_recreation,0.9121,positive,0.9925
+"Place that is great to stroll around and folks watch, particularly on the Sunday evening.",activities_and_recreation,0.9751,positive,0.9891
+Lake with a temple but kinda average,attractions_and_sightseeing,0.9932,neutral,0.9783
+Nice walk,activities_and_recreation,0.957,positive,0.8784
+Lovely part of Hanoi,climate_and_atmosphere,0.9736,positive,0.9915
+Good in the heart of Hanoi,climate_and_atmosphere,0.9814,positive,0.9031
+Beautiful!,attractions_and_sightseeing,0.9722,positive,0.9917
+Beautiful lake and Jade Mountain Island.,attractions_and_sightseeing,0.9912,positive,0.9912
+Nice lak,attractions_and_sightseeing,0.9863,neutral,0.5569
+Beautiful walk close to the historic center,attractions_and_sightseeing,0.7959,positive,0.9902
+Beautiful walk close to the historic center,activities_and_recreation,0.5986,positive,0.9882
+Calm in the midst of the storm,climate_and_atmosphere,0.9829,positive,0.8919
+a lovely way to relax during the evening.,climate_and_atmosphere,0.9795,positive,0.9917
+A Very Lively Place in Hanoi,climate_and_atmosphere,0.9766,positive,0.9913
+Beautiful tranquil area in the middle of a busy city,climate_and_atmosphere,0.9829,positive,0.9765
+A wonderful place to relax,climate_and_atmosphere,0.9292,positive,0.9916
+Go on a sunny day,climate_and_atmosphere,0.9619,positive,0.5214
+nothing particularly interesting,attractions_and_sightseeing,0.979,neutral,0.6476
+Pleasant intro to Hanoi,climate_and_atmosphere,0.9658,positive,0.9933
+Pretty Lake,attractions_and_sightseeing,0.9854,positive,0.7856
+Saturday and sunday are best,activities_and_recreation,0.8286,positive,0.9893
+Beautiful and Serene place,attractions_and_sightseeing,0.9639,positive,0.9938
+An early morning walk around Hoan Kiem Lake,activities_and_recreation,0.9468,positive,0.8461
+Lots to see and experience around it,attractions_and_sightseeing,0.8628,positive,0.943
+Good day,activities_and_recreation,0.814,positive,0.9114
+Idyllic hydrophilic space,climate_and_atmosphere,0.9697,positive,0.9825
+Hanoi's lifeline,climate_and_atmosphere,0.9585,positive,0.9826
+Peaceful,climate_and_atmosphere,0.9741,positive,0.9818
+Historical site and the reflection of local life,attractions_and_sightseeing,0.9829,positive,0.9732
+Serene Lake,attractions_and_sightseeing,0.644,positive,0.6894
+Serene Lake,climate_and_atmosphere,0.8311,positive,0.6265
+A nice reprieve from the chaos,climate_and_atmosphere,0.9775,positive,0.9659
+Sit there in the evening,climate_and_atmosphere,0.979,positive,0.9265
+Walked around the lake,activities_and_recreation,0.9727,positive,0.6012
+Interesting but not worth making a trip to Hanoi,attractions_and_sightseeing,0.978,neutral,0.9743
+A stroll in the misty morning,activities_and_recreation,0.8037,positive,0.9343
+A stroll in the misty morning,climate_and_atmosphere,0.7432,positive,0.9437
+Nice night view!,climate_and_atmosphere,0.9805,positive,0.9574
+A pretty lake in downtown with a small bridge and temple make for a nice stroll. Make it part of exploring the Old Quarter.,attractions_and_sightseeing,0.9741,positive,0.9112
+Lovely lake to stroll around and to sit and watch,attractions_and_sightseeing,0.6841,positive,0.9919
+Lovely lake to stroll around and to sit and watch,activities_and_recreation,0.8618,positive,0.992
+Stunning,attractions_and_sightseeing,0.9624,positive,0.9939
+Morning Must See,attractions_and_sightseeing,0.9556,positive,0.9856
+Weekend street closure and community activities,activities_and_recreation,0.686,neutral,0.8444
+Weekend street closure and community activities,logistics_and_infrastructure,0.7598,neutral,0.6724
+"Great atmosphere, Great people. I've made some friends here and they are really cool. Especially the locals here. Very friendly and enthusiastic",climate_and_atmosphere,0.8706,positive,0.9952
+"Great atmosphere, Great people. I've made some friends here and they are really cool. Especially the locals here. Very friendly and enthusiastic",service_and_value,0.9795,positive,0.9957
+Beautiful gem,attractions_and_sightseeing,0.9824,positive,0.9917
+Beautiful lake,attractions_and_sightseeing,0.9883,positive,0.9826
+Weekend must,activities_and_recreation,0.8403,positive,0.9921
+Ma Grier,attractions_and_sightseeing,0.8608,positive,0.5669
+A walk around the Lake,activities_and_recreation,0.9512,positive,0.7255
+Early morning walk to enjoy,activities_and_recreation,0.9741,positive,0.9358
+Beautiful area with plenty going on.,climate_and_atmosphere,0.9766,positive,0.9815
+Well worth 2 visits - mid week and weekend,attractions_and_sightseeing,0.666,positive,0.9933
+Day tour,activities_and_recreation,0.9502,neutral,0.9062
+Beautiful,attractions_and_sightseeing,0.959,positive,0.9853
+Nice place for couples,activities_and_recreation,0.6001,positive,0.8419
+Nice place for couples,climate_and_atmosphere,0.7739,positive,0.9183
+Beautiful lake,attractions_and_sightseeing,0.9883,positive,0.9826
+Lovely at night,climate_and_atmosphere,0.979,positive,0.9884
+"Ancient and very romantic, combined with the lake surface, creating an ancient and lyrical scene. I really like this place",attractions_and_sightseeing,0.5415,positive,0.995
+"Ancient and very romantic, combined with the lake surface, creating an ancient and lyrical scene. I really like this place",climate_and_atmosphere,0.9653,positive,0.9949
+An aged but packed lake,attractions_and_sightseeing,0.9409,neutral,0.5094
+An aged but packed lake,visitor_comfort_and_operation,0.5156,negative,0.9556
+Huge green lake,attractions_and_sightseeing,0.9824,positive,0.9671
+Nice experience,attractions_and_sightseeing,0.7446,positive,0.9215
+A landmark of Hanoi you can't miss!,attractions_and_sightseeing,0.9873,positive,0.9932
+A nice walk,activities_and_recreation,0.9644,positive,0.9636
+Lake Hogan Kiem in Hanoi,attractions_and_sightseeing,0.9761,positive,0.6207
+"Lovely, near Old Quarter",climate_and_atmosphere,0.8486,positive,0.9911
+A large and cool lake with fresh air,attractions_and_sightseeing,0.6465,positive,0.9891
+A large and cool lake with fresh air,climate_and_atmosphere,0.9717,positive,0.9898
+"Hồ Gươm is such a peaceful and scenic place right in the heart of Hanoi. Walking around the lake is relaxing, and the views are beautiful, especially early in the morning or at sunset. The area has a nice mix of locals, tourists, and street performers, which gives it a lively yet calm atmosphere. Perfect for a stroll, taking photos, or just enjoying the scenery.",climate_and_atmosphere,0.9937,positive,0.9934
+Go here!,service_and_value,0.96,positive,0.9936
+Beautiful Lake with the great asmosphere,attractions_and_sightseeing,0.8579,positive,0.9898
+Beautiful Lake with the great asmosphere,climate_and_atmosphere,0.8892,positive,0.9915
+Relaxing,activities_and_recreation,0.6084,positive,0.9834
+Relaxing,climate_and_atmosphere,0.6265,positive,0.9866
+Beautiful venue and nice park,attractions_and_sightseeing,0.9575,positive,0.9899
+Go for the night market,activities_and_recreation,0.9839,neutral,0.7313
+Great Place to walk around,activities_and_recreation,0.9785,positive,0.989
+Lung of the city centre,attractions_and_sightseeing,0.7007,neutral,0.747
+"Extremely Polluted, Acceptable for a Stroll",attractions_and_sightseeing,0.5884,negative,0.9163
+"Nice place to walk around, the week end there is no cars. If you are with children it is easy to walk. You can visit the temple on the lake, it is beautiful. But watch out the pickpockets",visitor_comfort_and_operation,0.9888,negative,0.6787
+very pretty,attractions_and_sightseeing,0.9614,positive,0.9798
+Dirtier than I remember,cleanliness_and_hygiene,0.8657,negative,0.9946
+Nice and scenic,attractions_and_sightseeing,0.9629,positive,0.8849
+Heart of Hanoi,climate_and_atmosphere,0.9775,positive,0.9905
