@@ -1,0 +1,62 @@
+# created by virtualenv automatically
+# Ignore venv files but track our project files
+Include/
+Lib/
+Scripts/
+pyvenv.cfg
+CACHEDIR.TAG
+
+# Environment variables (sensitive!)
+.env
+.env.local
+.env.*.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+build/
+dist/
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test & coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local test files
+test.html
+
+# Project-specific files
+private.txt
+command.txt
+
+# Data directories
+MinIO/data/
+airflow-docker/logs/
+
+# Downloaded/generated content
+scripts/scraperAPI/downloaded_pages/
+scripts/models/output_files/
+scripts/models/absa_results/
+scripts/models/absa_smoke_results/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints/
+
+# Airflow
+airflow-docker/config/airflow.cfg.bak
+airflow-docker/dags/__pycache__/
+

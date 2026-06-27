@@ -1,0 +1,4 @@
+airflow-docker/logs/
+__pycache__/
+*.pyc
+.env
