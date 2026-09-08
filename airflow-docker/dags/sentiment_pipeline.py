@@ -1,4 +1,4 @@
-from datetime import date, datetime
+from datetime import datetime, date
 
 from airflow import DAG
 from airflow.operators.bash import BashOperator
@@ -20,24 +20,25 @@ with DAG(
     catchup=False,
     tags=["sentiment", "minio", "duckdb"],
 ) as dag:
+    # overwrite tripadvisor pages
     scrape_raw_html = BashOperator(
         task_id="scrape_raw_html",
         bash_command=(
-            f"python {PROJECT_DIR}/scraperAPI/primary_page_scraper.py "
+            f"python {PROJECT_DIR}/src/scraping/scrape_primary_pages.py "
             "--site tripadvisor "
-            f"--url-file {PROJECT_DIR}/scraperAPI/spot_links.jsonl "
+            f"--url-file {PROJECT_DIR}/src/scraping/spot_links.jsonl "
             "--all "
             "--bucket raw "
             "--prefix tripadvisor/primary_pages "
             "--max-workers 5"
         ),
     )
-
-    today = date.today().strftime("%b-%d-%Y")
+    # parse only files modified-after today() 00:00:00 by default 
+    # and save to today() cleaned-bucket directory by default
     parse_html = BashOperator(
         task_id="parse_html",
         bash_command=(
-            f"python {PROJECT_DIR}/transform/clean.py "
+            f"python {PROJECT_DIR}/src/processing/clean_html.py "
             "--site tripadvisor "
             "--minio "
             "--all "
@@ -45,17 +46,15 @@ with DAG(
             "--bucket raw "
             "--prefix tripadvisor/primary_pages "
             "--cleaned-bucket cleaned "
-            f"--partition-date {today} "
             "--breadcrumb-prefix tripadvisor/breadcrumbs "
-            "--review-prefix tripadvisor/reviews"
+            "--review-prefix tripadvisor/reviews "
         ),
     )
-
+    # clean only files in today() cleaned-bucket directory by default
     duckdb_cleaning = BashOperator(
         task_id="duckdb_cleaning",
         bash_command=(
-            f"python {PROJECT_DIR}/clean2.py "
-            f"--partition-date {today} "
+            f"python {PROJECT_DIR}/src/pipelines/merge_cleaned_reviews.py "
         ),
     )
 

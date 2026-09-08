@@ -1,3 +1,4 @@
+from datetime import datetime
 import re
 from selectolax.parser import HTMLParser
 import json
@@ -6,11 +7,11 @@ def extract_review(soup):
     if isinstance(soup, str):
         soup = HTMLParser(soup)
 
+    data = {}
     poi_script = soup.css_first('div[data-automation="poi-jsonld"] script[type="application/ld+json"]')
     if poi_script:
         try:
-            poi_json = json.loads(poi_script.text().strip())
-            data = {}            
+            poi_json = json.loads(poi_script.text().strip())            
             # URL & IDs
             page_url = poi_json.get('url') or poi_json.get('@id')
             data['page_url'] = page_url
@@ -62,22 +63,59 @@ def extract_review(soup):
                 rating = "No Rating Found"
 
             ## Extract Review Title
-            title_h3 = review_card.css_first('h3')
-            if title_h3:
-                review_title = title_h3.text().strip()
-                if not review_title:
-                    review_title = "No Title Found"
-            else:
-                review_title = "No Title Found"
+            review_title = "No Title Found"
+            for title_anchor in review_card.css('a[target="_blank"]'):
+                title_span = title_anchor.css_first('span[lang="en"]')
+                if title_span:
+                    title_text = title_span.text().strip()
+                    if title_text:
+                        review_title = re.sub(r"\s+", " ", title_text)
+                        break
 
-            ## Extract timestamp
-            info_div = review_card.css_first('h3 + div')
-            if info_div:
-                parts = info_div.text().strip().split('•')
-                timestamp = parts[0].strip() if len(parts) > 0 else "No Timestamp Found"
-                traveler = parts[1].strip() if len(parts) > 1 else "Solo"
-            else:
-                timestamp, traveler = "No Timestamp Found", "Solo"
+            ## Extract timestamp from the footer metadata block
+            timestamp = "No Timestamp Found"
+            traveler = "Solo"
+
+            for candidate in review_card.css('div'):
+                text = candidate.text().strip()
+                if re.match(r'^Written\b', text, flags=re.IGNORECASE):
+                    timestamp = re.sub(r'^Written\s*', '', text, flags=re.IGNORECASE).strip()
+                    if re.search(r'This\s+review', timestamp, flags=re.IGNORECASE):
+                        timestamp = re.split(r'This\s+review', timestamp, flags=re.IGNORECASE, maxsplit=1)[0].strip()
+                    elif re.search(r'This', timestamp, flags=re.IGNORECASE):
+                        timestamp = re.split(r'This', timestamp, flags=re.IGNORECASE, maxsplit=1)[0].strip()
+                    break
+
+            if timestamp == "No Timestamp Found":
+                meta_div = review_card.css_first('div[class]')
+                if meta_div:
+                    meta_text = meta_div.text().strip()
+                    if '•' in meta_text:
+                        parts = [p.strip() for p in meta_text.split('•')]
+                        timestamp = parts[0] if parts else "No Timestamp Found"
+                        traveler = parts[1] if len(parts) > 1 and parts[1] else "Solo"
+                    else:
+                        timestamp = meta_text
+
+            def parse_timestamp_string(ts_str):
+                """Convert 'August 17, 2025' format to proper datetime"""
+                if ts_str and ts_str != "No Timestamp Found":
+                    try:
+                        return datetime.strptime(ts_str, "%B %d, %Y").isoformat()
+                    except:
+                        return None
+                return None
+
+            # Convert timestamp to ISO format if possible
+            parsed_timestamp = parse_timestamp_string(timestamp)
+
+            # If traveler is still "Solo", check for other traveler types in the metadata div
+            if traveler == "Solo":
+                for meta_div in review_card.css('div[class]'):
+                    meta_text = meta_div.text().strip()
+                    if re.search(r'\b(Couples|Friends|Family|Business|Solo)\b', meta_text, flags=re.IGNORECASE):
+                        traveler = re.search(r'\b(Couples|Friends|Family|Business|Solo)\b', meta_text, flags=re.IGNORECASE).group(0).capitalize()
+                        break
 
             ## Extract Comment
             def has_ancestor_tag(node, tag_name):
@@ -104,7 +142,7 @@ def extract_review(soup):
                 'author_id': author_id,
                 'rating': rating,
                 'review_title': review_title,
-                'timestamp': timestamp,
+                'timestamp': parsed_timestamp,
                 'traveler': traveler,
                 'review_comment': comment,
                 'geo_id': data.get('geo_id'),

@@ -1,6 +1,6 @@
-from transform.extract_description import extract_tripadvisor_data as extract_description_data
-from transform.extract_breadcrumb import extract_tripadvisor_data as extract_breadcrumb_data
-from transform.extract_review import extract_review
+from processing.extract_description import extract_tripadvisor_data as extract_description_data
+from processing.extract_breadcrumb import extract_tripadvisor_data as extract_breadcrumb_data
+from processing.extract_review import extract_review
 from sites.base import ExtractorSpec, SiteConfig
 
 

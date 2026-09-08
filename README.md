@@ -19,9 +19,9 @@ This project automates the collection and preprocessing of TripAdvisor review da
 
 The pipeline is intentionally modular:
 
-1. `scraperAPI/primary_page_scraper.py` crawls TripAdvisor pages and writes raw page content to MinIO under `raw/`.
-2. `transform/clean.py` reads raw HTML from MinIO, extracts structured review and breadcrumb content, and writes cleaned artifacts back to MinIO under `cleaned/`.
-3. `clean2.py` runs downstream DuckDB transformations and materializes analytical datasets, including multi-label sentiment output and sentence-pair records.
+1. `src/scraping/scrape_primary_pages.py` crawls TripAdvisor pages and writes raw page content to MinIO under `raw/`.
+2. `src/processing/clean_html.py` reads raw HTML from MinIO, extracts structured review and breadcrumb content, and writes cleaned artifacts back to MinIO under `cleaned/`.
+3. `src/pipelines/merge_cleaned_reviews.py` runs downstream DuckDB transformations and materializes analytical datasets, including multi-label sentiment output and sentence-pair records.
 4. Apache Airflow manages the orchestration, ensuring task dependencies, retries, and environment isolation via CeleryExecutor, Redis, and PostgreSQL.
 
 This design separates storage from compute, allowing the same underlying data lake to be reused across different processing stages and future model-serving layers.
@@ -42,12 +42,11 @@ This design separates storage from compute, allowing the same underlying data la
 git clone <repo-url> sentiment-analysis
 cd sentiment-analysis
 
-# 2. Copy environment defaults
-cp .env.example .env
+# 2. Create the environment file if needed
 # Edit .env as needed for MinIO access keys and Airflow configuration
 
-# 3. Start the containers
-docker compose up --build
+# 3. Build and start the containers
+docker compose up -d --build
 ```
 
 After startup:
@@ -67,24 +66,25 @@ The DAG sequence is:
 
 Use the Airflow UI to trigger runs and inspect task logs.
 
+The Compose file sets `PYTHONPATH=/opt/project/src` so Airflow tasks can import
+the project packages mounted under `src/`.
+
 ## Project Structure
 
 - `airflow-docker/`: Airflow DAGs, config, and runtime directories.
 - `docker-compose.yaml`: Container orchestration for Airflow, Redis, PostgreSQL, and MinIO.
-- `scraperAPI/`: Web scraping implementation and TripAdvisor URL management.
-- `transform/`: HTML cleaning and review extraction logic.
-- `scripts/`: Data preparation and dataset creation utilities.
+- `src/analysis/`: Exploratory analysis notebooks and supporting data.
+- `src/common/`: Shared storage, object naming, and project-path utilities.
+- `src/modeling/`: Labeling, data loading, modeling notebooks, and generated outputs.
+- `src/pipelines/`: Pipeline entrypoints for downstream data processing.
+- `src/processing/`: HTML cleaning and review extraction logic.
+- `src/scraping/`: Scraper entrypoints, URL files, and downloaded test pages.
+- `src/sites/`: Site-specific configurations and extractors.
 - `MinIO/`: Persistent storage mount for the local object store.
 
 ## Notes
-- Check out ./models/models.ipynb for sentiment modelling approaches
+- Check out `src/modeling/model_training.ipynb` for sentiment modelling approaches.
+- The scraper expands a URL entry into review-page pagination based on its `comments` value; comment out entries in `src/scraping/spot_links.jsonl` to exclude them.
+- Use `docker compose up -d` to start the existing image without rebuilding it.
 - Model training is performed externally on rental platforms and is not included in this repository.
 - This project emphasizes data pipeline engineering and dataset preparation rather than model deployment.
-
-## Future Roadmap
-
-- Add automated integration tests for DAG execution and data validation.
-- Introduce metric-driven monitoring on data freshness, record counts, and schema drift.
-- Add a lightweight serving layer to expose preprocessed sentiment artifacts via API.
-- Migrate storage to a cloud-native object store for scalable production deployment.
-- Extend scraping support to additional review platforms and content sources.

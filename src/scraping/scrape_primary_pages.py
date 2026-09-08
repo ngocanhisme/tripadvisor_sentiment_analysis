@@ -6,14 +6,14 @@ import os
 from concurrent.futures import ThreadPoolExecutor, as_completed
 
 try:
-    from project_paths import bootstrap_project_path, load_project_env
+    from common.project_paths import bootstrap_project_path, load_project_env
 except ModuleNotFoundError:
     import sys
     from pathlib import Path
 
     scripts_dir = Path(__file__).resolve().parents[1]
     sys.path.insert(0, str(scripts_dir))
-    from project_paths import bootstrap_project_path, load_project_env
+    from common.project_paths import bootstrap_project_path, load_project_env
 
 bootstrap_project_path()
 load_project_env()

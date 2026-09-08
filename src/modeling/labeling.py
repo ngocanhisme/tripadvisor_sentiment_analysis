@@ -1,17 +1,22 @@
 import io
+import json
 import os
 import sys
-from pathlib import Path
-sys.path.insert(0, str(Path.cwd()))
-import pandas as pd
 import time
-import json
+from pathlib import Path
+
+import pandas as pd
 from google import genai
 from google.genai import types
 from pydantic import BaseModel
-from scripts.models.load_data import load_data
-from scripts.common.storage import get_minio_client, ensure_bucket, upload_bytes
-from scripts.project_paths import load_project_env
+
+REPO_ROOT = Path(__file__).resolve().parents[2]
+if str(REPO_ROOT) not in sys.path:
+    sys.path.insert(0, str(REPO_ROOT))
+
+from src.modeling.load_data import load_data
+from src.common.storage import ensure_bucket, get_minio_client, upload_bytes
+from src.common.project_paths import load_project_env
 
 load_project_env()
 
@@ -208,6 +213,6 @@ def save_dataframe_to_minio(df, bucket="gold", object_name="tripadvisor/labeled/
 # --- Run the function ---
 if __name__ == "__main__":
     label_dataset(
-        labeled_csv="./scripts/models/output_files/labeled_100_reviews.csv", 
+        labeled_csv="./src/modeling/output_files/labeled_100_reviews.csv", 
         unlabeled_df=load_data('full')
     )

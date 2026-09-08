@@ -1,9 +1,16 @@
-import duckdb
+import os
 import sys
 from pathlib import Path
-sys.path.insert(0, str(Path.cwd()))
-from scripts.project_paths import bootstrap_project_path, load_project_env
-import os
+import pandas as pd
+
+import duckdb
+
+REPO_ROOT = Path(__file__).resolve().parents[2]
+if str(REPO_ROOT) not in sys.path:
+    sys.path.insert(0, str(REPO_ROOT))
+
+from src.common.project_paths import bootstrap_project_path, load_project_env
+
 
 def load_data(query):
     bootstrap_project_path()
@@ -32,7 +39,7 @@ def load_data(query):
             USE_SSL '{minio_secure}'
         );
     """)
-    if query == 'full':
+    if query == "full":
         try:
             prompt_data = con.execute("""
         SELECT 
@@ -47,8 +54,8 @@ def load_data(query):
             return prompt_data
         except duckdb.Error:
             print("No existing gold full data found.")
-    
-    if query == 'reviews':
+
+    if query == "reviews":
         try:
             dataset = con.execute("""
                 SELECT review_comment, aspect, sentiment, confidence
@@ -60,17 +67,44 @@ def load_data(query):
         except duckdb.Error:
             print("No existing gold review data found.")
 
-    if query == 'multiple_author':
+    if query == "multiple_author":
         try:
             dataset = con.execute("""
-                SELECT author_id
-                FROM read_parquet('s3://gold/tripadvisor/reviews/*.parquet')
-                GROUP BY author_id
-                HAVING COUNT(*) >=2;
+                WITH review_places AS (
+                    SELECT
+                        r.author_id,
+                        r.geo_id,
+                        r.detail_id,
+                        r.review_comment,
+                        r.rating AS comment_rating,
+                        r.review_title,
+                        r.traveler,
+                        r.timestamp AS time_stamp,
+                        b.description AS spot_description,
+                        b.breadcrumb,
+                        b.latitude,
+                        b.longitude,
+                    FROM read_parquet('s3://gold/tripadvisor/reviews/*.parquet', union_by_name = true) AS r
+                    LEFT JOIN read_parquet('s3://gold/tripadvisor/breadcrumbs/*.parquet', union_by_name = true) AS b
+                        USING (geo_id, detail_id)
+                )
+                SELECT *
+                FROM review_places
+                WHERE author_id IN (
+                    SELECT author_id
+                    FROM review_places
+                    GROUP BY author_id
+                    HAVING COUNT(DISTINCT geo_id || '-' || detail_id) >= 2
+                )
+                ORDER BY author_id, geo_id, detail_id, time_stamp;
             """).df()
             print(f"Loaded {len(dataset)} rows of author review data")
+            print(dataset[['author_id', 'breadcrumb']])
+            dataset.to_csv("./src/modeling/outputs/multiple_author_reviews.csv", index=False)
             return dataset
-        except duckdb.Error as e: 
+        except duckdb.Error as e:
             print("No existing author data found.", e)
+
+
 if __name__ == "__main__":
-    load_data('full')
+    load_data("multiple_author")

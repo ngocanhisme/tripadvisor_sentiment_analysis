@@ -3,32 +3,30 @@ import os
 from datetime import date
 
 try:
-    from project_paths import bootstrap_project_path, load_project_env
+    from common.project_paths import bootstrap_project_path, load_project_env
 except ModuleNotFoundError:
     import sys
     from pathlib import Path
 
     scripts_dir = Path(__file__).resolve().parents[1]
     sys.path.insert(0, str(scripts_dir))
-    from project_paths import bootstrap_project_path, load_project_env
+    from common.project_paths import bootstrap_project_path, load_project_env
 
 bootstrap_project_path()
 load_project_env()
 
-from common.storage import get_minio_client
+from common.storage import get_minio_client, list_objects_modified_after, read_html_from_minio
 from sites import get_site_config
-from transform.html_pipeline import (
-    load_html_objects,
+from processing.html_pipeline import (
     load_local_html,
     parse_html,
-    parse_html_objects,
     parse_modified_after,
     save_parsed_results,
 )
 
 
 def default_modified_after():
-    return date.today().isoformat()
+    return date.today().isoformat() + "T00:00:00"  # Default to today at midnight
 
 
 def default_partition_date():
@@ -66,7 +64,6 @@ def build_parser():
     parser.add_argument("--review-prefix", default=os.environ.get("REVIEW_PREFIX"), help="Compatibility alias for --output-prefix reviews=...")
     return parser
 
-
 def build_output_prefix_overrides(args):
     overrides = parse_output_prefix_overrides(args.output_prefix)
     if args.breadcrumb_prefix:
@@ -88,37 +85,72 @@ def run_cleaning(args):
 
     if args.minio:
         limit = None if args.all else 1
-        html_files = load_html_objects(
+        
+        # Get just the object names (no content loaded yet)
+        object_names = list_objects_modified_after(
+            minio_client,
             bucket=args.bucket,
             prefix=source_prefix,
-            minio_client=minio_client,
+            suffix=".html",
             modified_after=modified_after,
-            limit=limit,
         )
-        print(f"Loaded {len(html_files)} HTML files from MinIO modified on or after {args.modified_after}.")
-        parsed_results = parse_html_objects(html_files, site_config)
+        if limit is not None:
+            object_names = object_names[:limit]
+        
+        if not object_names:
+            raise ValueError(f"No HTML objects found in {args.bucket}/{source_prefix} after {args.modified_after}")
+        
+        print(f"Processing {len(object_names)} HTML files from MinIO modified on or after {args.modified_after}.")
+        
+        if not args.save_cleaned:
+            # Preview mode: load and print
+            for object_name, _ in object_names:
+                html_content = read_html_from_minio(minio_client, args.bucket, object_name)
+                parsed = parse_html(html_content, site_config)
+                print(f"Object: {object_name}")
+                print(parsed)
+            return []
+        
+        # File-by-file mode: load, parse, save immediately to avoid OOM
+        all_saved = []
+        for object_name, _ in object_names:
+            html_content = read_html_from_minio(minio_client, args.bucket, object_name)
+            parsed = parse_html(html_content, site_config)
+            saved = save_parsed_results(
+                [(object_name, parsed)],
+                bucket=args.cleaned_bucket,
+                site_config=site_config,
+                minio_client=minio_client,
+                partition_date=args.partition_date,
+                output_prefix_overrides=build_output_prefix_overrides(args),
+            )
+            all_saved.extend(saved)
+            for data_type, _, saved_object_name in saved:
+                print(f"Saved {data_type} from {object_name} as {saved_object_name}")
+        
+        print(f"Completed: Saved {len(all_saved)} parsed files to MinIO bucket: {args.cleaned_bucket}")
+        return all_saved
     else:
         html_content = load_local_html()
-        parsed_results = [("local/test.html", parse_html(html_content, site_config))]
-
-    if not args.save_cleaned:
-        for source_object, parsed in parsed_results:
-            print(f"Object: {source_object}")
+        if not args.save_cleaned:
+            parsed = parse_html(html_content, site_config)
+            print("Object: local/test.html")
             print(parsed)
-        return []
-
-    saved = save_parsed_results(
-        parsed_results,
-        bucket=args.cleaned_bucket,
-        site_config=site_config,
-        minio_client=minio_client,
-        partition_date=args.partition_date,
-        output_prefix_overrides=build_output_prefix_overrides(args),
-    )
-    print(f"Saved {len(saved)} parsed files to MinIO bucket: {args.cleaned_bucket}")
-    for data_type, _, object_name in saved:
-        print(f"Saved {data_type} as {object_name}")
-    return saved
+            return []
+        
+        parsed = parse_html(html_content, site_config)
+        saved = save_parsed_results(
+            [("local/test.html", parsed)],
+            bucket=args.cleaned_bucket,
+            site_config=site_config,
+            minio_client=minio_client,
+            partition_date=args.partition_date,
+            output_prefix_overrides=build_output_prefix_overrides(args),
+        )
+        print(f"Saved {len(saved)} parsed files to MinIO bucket: {args.cleaned_bucket}")
+        for data_type, _, object_name in saved:
+            print(f"Saved {data_type} as {object_name}")
+        return saved
 
 
 def main():

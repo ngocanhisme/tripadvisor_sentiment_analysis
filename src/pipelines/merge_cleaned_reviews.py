@@ -4,7 +4,7 @@ import argparse
 
 import duckdb
 
-from project_paths import bootstrap_project_path, load_project_env
+from common.project_paths import bootstrap_project_path, load_project_env
 
 bootstrap_project_path()
 load_project_env()
@@ -158,7 +158,7 @@ con.execute("""
         author_id,
         rating,
         TRIM(review_title) AS review_title,
-        TRY_STRPTIME(timestamp, '%b %Y') AS timestamp,
+        timestamp,
         traveler,
         COALESCE(review_comment, 'No comment provided') AS review_comment,
         geo_id,

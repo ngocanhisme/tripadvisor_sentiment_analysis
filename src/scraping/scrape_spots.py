@@ -5,23 +5,23 @@ from pathlib import Path
 import requests
 
 try:
-    from project_paths import bootstrap_project_path, load_project_env
+    from common.project_paths import bootstrap_project_path, load_project_env
 except ModuleNotFoundError:
     import sys
 
     scripts_dir = Path(__file__).resolve().parents[1]
     sys.path.insert(0, str(scripts_dir))
-    from project_paths import bootstrap_project_path, load_project_env
+    from common.project_paths import bootstrap_project_path, load_project_env
 
 bootstrap_project_path()
 load_project_env()
 
-from scraperAPI import spot_url
+from scraping import spot_urls
 
 output_dir = Path(__file__).resolve().parent / 'downloaded_pages'
 output_dir.mkdir(exist_ok=True)
 
-for url in spot_url.spot_urls:
+for url in spot_urls.spot_urls:
     payload = {
         'api_key': os.environ.get('SCRAPERAPI_KEY'),
         'url': url,
