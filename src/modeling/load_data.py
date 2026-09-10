@@ -99,12 +99,32 @@ def load_data(query):
                 ORDER BY author_id, geo_id, detail_id, time_stamp;
             """).df()
             print(f"Loaded {len(dataset)} rows of author review data")
-            print(dataset[['author_id', 'breadcrumb']])
-            dataset.to_csv("./src/modeling/outputs/multiple_author_reviews.csv", index=False)
+            print(dataset[["author_id", "breadcrumb"]])
+            dataset.to_csv(
+                "./src/modeling/outputs/multiple_author_reviews.csv", index=False
+            )
             return dataset
         except duckdb.Error as e:
             print("No existing author data found.", e)
 
+    if query == "HK_LAKE":
+        try:
+            prompt_data = con.execute("""
+        SELECT 
+            r.geo_id, r.detail_id, r.timestamp,r.author_id, r.traveler, 
+            r.review_comment, r.rating, b.description, b.breadcrumb
+        FROM read_parquet('s3://gold/tripadvisor/reviews/*.parquet') AS r
+        LEFT JOIN read_parquet('s3://gold/tripadvisor/breadcrumbs/*.parquet') AS b 
+            USING (geo_id, detail_id)
+        WHERE (r.geo_id = 'g293924' AND r.detail_id = 'd311070');
+            """).df()
+            print(f"Loaded {len(prompt_data)} rows of full data")
+            return prompt_data
+        except duckdb.Error:
+            print("No existing gold full data found.")
+
 
 if __name__ == "__main__":
-    load_data("multiple_author")
+    load_data("HK_LAKE").to_csv(
+        "./src/modeling/output_files/HK_LAKE_reviews.csv", index=False
+    )
